@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Escape Road",
+    "cover": "/games/escape-road/screenshot.webp",
+    "url": "/games/escape-road",
+    "category": "Stunt",
+    "visible": true,
+    "position": "bottom"
+  },
+  {
+    "title": "Bike Xtreme",
+    "cover": "/games/bike-xtreme/screenshot.png",
+    "url": "/games/bike-xtreme",
+    "category": "",
+    "visible": true,
+    "position": "bottom"
+  },
+  {
+    "title": "Moto X3M",
+    "cover": "/games/moto-x3m/screenshot.png",
+    "url": "/games/moto-x3m",
+    "category": "",
+    "visible": true,
+    "position": "bottom"
+  },
+  {
+    "title": "Slope",
+    "cover": "/games/slope/screenshot.png",
+    "url": "/games/slope",
+    "category": "",
+    "visible": true,
+    "position": "bottom"
+  },
+  {
+    "title": "Subway Surfers",
+    "cover": "/games/subway-surfers/screenshot.png",
+    "url": "/games/subway-surfers",
+    "category": "",
+    "visible": true,
+    "position": "bottom"
+  },
+  {
+    "title": "Cowboy Safari",
+    "cover": "/games/cowboy-safari/screenshot.png",
+    "url": "/games/cowboy-safari",
+    "category": "",
+    "visible": true,
+    "position": "bottom"
+  },
+  {
+    "title": "Wacky Flip",
+    "cover": "/games/wacky-flip/screenshot.png",
+    "url": "/games/wacky-flip",
+    "category": "",
+    "visible": true,
+    "position": "bottom"
+  },
+  {
+    "title": "Tap Road",
+    "cover": "/games/tap-road/screenshot.webp",
+    "url": "/games/tap-road",
+    "category": "",
+    "visible": true,
+    "position": "bottom"
+  },
+  {
+    "title": "Ragdoll Playground",
+    "cover": "/games/ragdoll-playground/screenshot.png",
+    "url": "/games/ragdoll-playground",
+    "category": "",
+    "visible": true,
+    "position": "bottom"
+  },
+  {
+    "title": "Street Wheelie",
+    "cover": "/games/street-wheelie/screenshot.png",
+    "url": "/games/street-wheelie",
+    "category": "",
+    "visible": true,
+    "position": "bottom"
+  }
+]

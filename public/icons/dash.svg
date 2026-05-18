@@ -1,0 +1,9 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 跑步人物图标 -->
+  <path d="M13.5 5.5C14.6 5.5 15.5 4.6 15.5 3.5S14.6 1.5 13.5 1.5 11.5 2.4 11.5 3.5 12.4 5.5 13.5 5.5Z" fill="currentColor"/>
+  <path d="M9.8 8.9L7 23H9.1L10.9 15L13 17V23H15V15.5L12.2 12.5L13 9.5C13.5 10.5 14.2 11.2 15.1 11.7L16.5 10.3C15.2 9.6 14.2 8.5 13.7 7.1L13.1 5.6C12.9 5.1 12.5 4.8 12 4.8S11.1 5.1 10.9 5.6L8.8 10.5L3 15.5L4.4 16.9L9.8 8.9Z" fill="currentColor"/>
+  <!-- 速度线条 -->
+  <path d="M2 7H6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M1 10H5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M3 13H7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg>

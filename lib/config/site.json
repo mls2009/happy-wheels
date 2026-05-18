@@ -1,0 +1,75 @@
+{
+  "name": "Happy Wheels",
+  "slogan": "Chaos, crashes, and stunt survival",
+  "domain": "https://happywheels2.org",
+  "icon": "/favicon.ico",
+  "logo": "/logo.svg",
+  "appleIcon": "/apple-touch-icon.png",
+  "templateType":"game-box",
+  "theme": {
+    "name":"deep-red",
+    "headFont": "Arial, sans-serif",
+    "primaryColor": "#007bff",
+    "fontColor": "#333333",
+    "backgroundColor": "#ffffff"
+  },
+  "gaId": "",
+  "clarityId": "",
+  "plausible": "",
+  "gameType": "iframe",
+  "gameIframeUrl": "https://happy-wheels-online.github.io/file/",
+  "gameRedirectUrl": "",
+  "bgType": "iframe",
+  "bgImage": "",
+  "bgVideo": "",
+  "friendLinks":[],
+  "gameDownload": {
+    "showDownloadButton": true,
+    "downloadUrls": {
+      "ios": "",
+      "android": "",
+      "pc": "",
+      "steam": "",
+      "mac": ""
+    }
+  },
+  "isShowFAQs": true,
+  "isShowVideo": false,
+  "videos": [
+    {
+      "title": "",
+      "url": ""
+    }
+  ],
+  "isShowComments": true,
+  "isShowTweets": false,
+  "useRealTweets": false,
+  "tweets": [
+    ""
+  ],
+  "comments": [
+    {
+      "author": "GameMaster_2024",
+      "role": "Pro Player",
+      "content": "Happy Wheels is pure physics chaos: brutal obstacle courses, hilarious ragdoll crashes, and impossible-looking stunts that keep every run unpredictable.",
+      "avatar": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "author": "RhythmGamer",
+      "role": "Gaming Enthusiast",
+      "content": "It is simple to start and hard to master. Every level feels like a new challenge, and the ragdoll physics make each attempt entertaining even when you fail.",
+      "avatar": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "author": "HappyWheelsFan",
+      "role": "Regular Player",
+      "content": "The stunt tracks are chaotic in the best way. You can race, fall, crash, and retry without the experience ever feeling boring.",
+      "avatar": "https://i.pravatar.cc/150?img=3"
+    }
+  ],
+  "isShowRecommendation": true,
+  "enablePromotion": false,
+  "customizeFeatures": true,
+  "customHeadContent": "",
+  "isShowNavbarTitle": false
+}

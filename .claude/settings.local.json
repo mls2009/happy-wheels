@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build)",
+      "Bash(find .next/static -name \"*.js\" -exec ls -lh {})",
+      "Bash(find .next/static/chunks -name \"*.js\" -exec ls -lh {})",
+      "Bash(ls:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(node:*)",
+      "Bash(npm run dev)",
+      "Bash(git add .)",
+      "Bash(git add \"app/[locale]/(public)/page.tsx\")",
+      "Bash(git diff \"app/[locale]/(public)/page.tsx\")",
+      "Bash(git commit -m \"fix(home): 修复首页自定义特征在Vercel部署时不显示的问题\n\n- 添加features-content.ts模块预加载所有MDX文件内容\n- 确保在无服务器环境中正确读取features文件\n- 解决构建时MDX文件依赖检测问题\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\")",
+      "Bash(git push origin main)",
+      "Bash(git commit -m \"fix(features): 修复游戏详情页自定义特征不显示问题\n\n- 扩展features-content.ts支持游戏详情页features文件预加载\n- 修改游戏详情页使用预加载的features内容\n- 确保所有自定义特征在Vercel环境正确显示\n- 添加双重回退机制保证开发环境兼容性\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\")",
+      "Bash(git commit -m \"feat(features): 完全重构features预加载机制确保Vercel环境兼容性\n\n- 添加静态features内容生成器(scripts/generate-features-content.js)\n- 生成预构建的features数据文件(generated-features-data.json)\n- 更新构建流程在编译前生成features数据\n- 修改features-content.ts使用静态数据优先，运行时回退\n- 确保generated-features-data.json包含在NFT依赖文件中\n- 完全解决Vercel无服务器环境自定义特征不显示问题\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\")",
+      "Bash(git remote add new-temple https://github.com/mls2009/new-temple.git)",
+      "Bash(git push new-temple main)",
+      "Bash(Remove-Item -Recurse -Force \"app/[locale]/(public)/games/golf-hit\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

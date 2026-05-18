@@ -1,0 +1,104 @@
+{
+  "subway-surfers": {
+    "title": "Subway Surfers | Endless Runner",
+    "slogan": "Dash, Dodge, and Chase Your High Score!",
+    "description": "Subway Surfers is a free endless runner where you swipe to dodge trains and collect coins across global cities. Play as Jake in the top mobile arcade game.",
+    "Loading": {
+      "title": "Loading Subway Surfers..."
+    },
+    "loadingTitle": "Loading Subway Surfers...",
+    "Navbar": {
+      "title": "Nav"
+    },
+    "Common": {
+      "createAt": "Create At",
+      "guide": "Guide",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfServices": "Terms of Services",
+      "text": "Content",
+      "help": "Help",
+      "friendlyLinks": "Friendly Links",
+      "articleList": "Article List",
+      "home": "Home",
+      "next": "Next",
+      "previous": "Previous"
+    },
+    "HomeIframe": {
+      "title": "Play Subway Surfers",
+      "description": "Dash, Dodge, and Chase Your High Score!",
+      "iframeTitle": "Game Preview",
+      "fullscreenButton": "Fullscreen",
+      "shareButton": "Share",
+      "urlCopied": "URL copied to clipboard!",
+      "downloadGame": "Download Game",
+      "playGame": "Play Game"
+    },
+    "HomeFeatures": {
+      "gameTitle": "Subway Surfers | Endless Runner",
+      "whatIsTitle": "What is Subway Surfers?",
+      "whatIsDescription": "Subway Surfers is an endless runner where you swipe to dodge trains, jump over barriers, and collect coins across colorful railway tracks.",
+      "howToPlayTitle": "How to Play Subway Surfers",
+      "howToPlayStep1": "Launch the Game: Access it online and get started instantly.",
+      "howToPlayStep2": "Master the Controls: Learn the intuitive control system.",
+      "howToPlayStep3": "Achieve Victory: Complete challenges and reach new heights.",
+      "keyFeaturesTitle": "Key Features of Subway Surfers",
+      "feature1Title": "Engaging Gameplay",
+      "feature1Description": "Experience immersive and challenging gameplay mechanics.",
+      "feature2Title": "Stunning Graphics",
+      "feature2Description": "Enjoy high-quality visuals and smooth animations.",
+      "feature3Title": "Progressive Difficulty",
+      "feature3Description": "Master increasingly challenging levels and obstacles.",
+      "feature4Title": "Free to Play",
+      "feature4Description": "Enjoy unlimited gaming challenges and entertainment without restrictions."
+    },
+    "HomeFAQs": {
+      "title": "FAQs about Subway Surfers"
+    },
+    "HomeRelatedVideo": {
+      "title": "Game Video"
+    },
+    "HomeRecommendation": {
+      "title": "Recommends"
+    },
+    "HomeComments": {
+      "title": "Comments on Subway Surfers"
+    },
+    "GamePage": {
+      "title": "All Games",
+      "description": "All Games",
+      "games": "Games"
+    },
+    "CategoryPage": {
+      "categories": "Categories",
+      "noCategories": "No categories found",
+      "viewMore": "View More",
+      "page": "Page"
+    },
+    "faqs": [
+      {
+        "question": "Can I play Subway Surfers with friends in multiplayer mode?",
+        "answer": "Subway Surfers is officially a single-player game; there is no real-time PvP or co-op mode where you run together on the same track. You can, however, connect to social profiles or platform services to compare scores with friends on leaderboards and complete missions like 'Beat 1 Friend.'"
+      },
+      {
+        "question": "What are the best strategies for winning in Subway Surfers?",
+        "answer": "There is no final 'win,' but for higher scores and longer runs, focus on raising your multiplier by completing missions. Use hoverboards as shields at high speed, stay on train tops to avoid ground obstacles, and upgrade power-ups like Jetpack, Coin Magnet, and 2x Multiplier. Learn obstacle patterns and practice quick jump-cancel and mid-air lane switching for precise control."
+      },
+      {
+        "question": "What are the main mission types?",
+        "answer": "Missions in Subway Surfers are grouped into sets of three; completing a set increases your multiplier or rewards a Super Mystery Box. Types include collecting specific coins in one or multiple runs, reaching score thresholds, picking up power-ups (Super Sneakers, Coin Magnets), using hoverboards, collecting Mystery Boxes or keys, and performing actions like jumping, rolling, stumbling, or getting caught within a set time."
+      },
+      {
+        "question": "Is this game free to play?",
+        "answer": "Yes. Subway Surfers is listed as a free app on Google Play and the App Store and ranks among the top free arcade games. The game supports itself with ads and optional in-app purchases for coins, keys, characters, boards, and special offers, but the core gameplay is fully accessible without paying."
+      },
+      {
+        "question": "Do I need to download or install anything to play Subway Surfers?",
+        "answer": "The official version of Subway Surfers is a mobile application, so you need to download and install it from the Google Play Store or Apple App Store to play on phones and tablets. There are browser-based clones and emulated versions that mimic controls with arrow keys, but these are not officially supported; for the true experience, installation is required."
+      },
+      {
+        "question": "Is Subway Surfers suitable for beginners?",
+        "answer": "Subway Surfers is very accessible for beginners due to its simple controls, short runs, and forgiving early difficulty. It is not a battle royale game, but it helps build reaction time, pattern recognition, and comfort with touch controls, making it a good entry point for new players before moving into more complex multiplayer titles."
+      }
+    ]
+  }
+}

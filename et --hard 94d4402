@@ -1,0 +1,5 @@
+[33m7d2c63a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32msnapshot/6898b9[m[33m, [m[1;31msnapshot/snapshot/6898b9[m[33m, [m[1;31msnapshot/HEAD[m[33m, [m[1;31morigin/snapshot/6898b9[m[33m)[m feat: 优化游戏页面组件，添加懒加载支持，更新配置
+[33m94d4402[m feat: 优化canonical URL生成逻辑，添加sitemap支持
+[33m9a68f79[m feat: 完善canonical URL和robots配置，修复首页canonical缺失问题
+[33m97b4666[m 修复Golf Hit游戏推荐配置和添加游戏操作指南
+[33ma373c9b[m feat: 添加 Golf Hit 游戏，修复语言切换和调试功能

@@ -1,0 +1,104 @@
+{
+  "tap-road": {
+    "title": "Tap Road | Endless Runner",
+    "slogan": "Tap, Dodge, and Survive the Neon Rush!",
+    "description": "Play Tap Road, a free endless runner HTML5 game. Control a ball, tap to switch lanes, dodge numbered obstacles, and collect gems. Test your reflexes in this neon-paced browser game!",
+    "Loading": {
+      "title": "Loading Tap Road..."
+    },
+    "loadingTitle": "Loading Tap Road...",
+    "Navbar": {
+      "title": "Nav"
+    },
+    "Common": {
+      "createAt": "Create At",
+      "guide": "Guide",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfServices": "Terms of Services",
+      "text": "Content",
+      "help": "Help",
+      "friendlyLinks": "Friendly Links",
+      "articleList": "Article List",
+      "home": "Home",
+      "next": "Next",
+      "previous": "Previous"
+    },
+    "HomeIframe": {
+      "title": "Play Tap Road",
+      "description": "Tap, Dodge, and Survive the Neon Rush!",
+      "iframeTitle": "Game Preview",
+      "fullscreenButton": "Fullscreen",
+      "shareButton": "Share",
+      "urlCopied": "URL copied to clipboard!",
+      "downloadGame": "Download Game",
+      "playGame": "Play Game"
+    },
+    "HomeFeatures": {
+      "gameTitle": "Tap Road | Endless Runner",
+      "whatIsTitle": "What is Tap Road?",
+      "whatIsDescription": "Tap Road is a fast-paced endless runner where you guide a glowing ball along neon tracks, tapping to dodge obstacles and collect gems for unlocks.",
+      "howToPlayTitle": "How to Play Tap Road",
+      "howToPlayStep1": "Launch the Game: Access it online and get started instantly.",
+      "howToPlayStep2": "Master the Controls: Learn the intuitive control system.",
+      "howToPlayStep3": "Achieve Victory: Complete challenges and reach new heights.",
+      "keyFeaturesTitle": "Key Features of Tap Road",
+      "feature1Title": "Engaging Gameplay",
+      "feature1Description": "Experience immersive and challenging gameplay mechanics.",
+      "feature2Title": "Stunning Graphics",
+      "feature2Description": "Enjoy high-quality visuals and smooth animations.",
+      "feature3Title": "Progressive Difficulty",
+      "feature3Description": "Master increasingly challenging levels and obstacles.",
+      "feature4Title": "Free to Play",
+      "feature4Description": "Enjoy unlimited gaming challenges and entertainment without restrictions."
+    },
+    "HomeFAQs": {
+      "title": "FAQs about Tap Road"
+    },
+    "HomeRelatedVideo": {
+      "title": "Game Video"
+    },
+    "HomeRecommendation": {
+      "title": "Recommends"
+    },
+    "HomeComments": {
+      "title": "Comments on Tap Road"
+    },
+    "GamePage": {
+      "title": "All Games",
+      "description": "All Games",
+      "games": "Games"
+    },
+    "CategoryPage": {
+      "categories": "Categories",
+      "noCategories": "No categories found",
+      "viewMore": "View More",
+      "page": "Page"
+    },
+    "faqs": [
+      {
+        "question": "Can I play Tap Road with friends in multiplayer mode?",
+        "answer": "No, Tap Road is a single-player endless runner. There is no real-time multiplayer mode; you compete against your own high scores and compare rankings on online leaderboards instead of racing other players directly."
+      },
+      {
+        "question": "What are the best strategies for winning in Tap Road?",
+        "answer": "To maximize your run length and climb leaderboards, prioritize obstacle avoidance over collecting gems. Time each tap precisely to switch lanes at the right moment, avoid spamming, and keep your eyes ahead on the road to anticipate numbered bricks. Regular practice improves your reflexes, as the game emphasizes skill growth through repetition."
+      },
+      {
+        "question": "What are the main mission types in Tap Road?",
+        "answer": "Tap Road is an endless runner without traditional story levels, but it includes several mission-like systems: endless run objectives (go as far as possible while dodging obstacles), obstacle milestones (reaching certain distances or numbered brick counts), daily rewards and challenges that grant gems for specific score goals, and unlock goals to collect gems for new tracks and ball skins (normal, rare, epic, ranked, secret)."
+      },
+      {
+        "question": "Is this game free to play?",
+        "answer": "Yes, Tap Road is completely free to play on its official site and major browser hosts like IO Games. You earn gems and unlock cosmetics through gameplay and daily rewards; there are no mandatory payments required to access the core game experience."
+      },
+      {
+        "question": "Do I need to download or install anything to play Tap Road?",
+        "answer": "For the primary browser version, no download or installation is needed—it runs directly in your browser using HTML5. However, there are related mobile titles like Tap Tap Road on iOS/Android that require installation from app stores, but the browser version remains fully playable without any setup."
+      },
+      {
+        "question": "Is Tap Road suitable for beginners to battle royale games?",
+        "answer": "Tap Road is not a battle royale game; it is a single-player endless runner focused on reflexes and lane switching. However, its simple controls, short play sessions, and gradually increasing difficulty make it very suitable for beginners to fast-paced arcade games, helping build reaction time and focus before moving into more complex multiplayer genres like battle royales."
+      }
+    ]
+  }
+}

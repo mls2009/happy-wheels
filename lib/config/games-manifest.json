@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "escape-road",
+    "pageName": "escape-road",
+    "name": "Escape Road",
+    "categories": [
+      "New Games"
+    ],
+    "screenshotUrl": "/games/escape-road/screenshot.webp"
+  },
+  {
+    "slug": "bike-xtreme",
+    "pageName": "bike-xtreme",
+    "name": "Bike Xtreme",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/bike-xtreme/screenshot.png"
+  },
+  {
+    "slug": "moto-x3m",
+    "pageName": "moto-x3m",
+    "name": "Moto X3M",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/moto-x3m/screenshot.png"
+  },
+  {
+    "slug": "slope",
+    "pageName": "slope",
+    "name": "Slope",
+    "categories": [
+      "Featured Games",
+      "Browser Games"
+    ],
+    "screenshotUrl": "/games/slope/screenshot.png"
+  },
+  {
+    "slug": "subway-surfers",
+    "pageName": "subway-surfers",
+    "name": "Subway Surfers",
+    "categories": [
+      "Featured Games",
+      "Browser Games"
+    ],
+    "screenshotUrl": "/games/subway-surfers/screenshot.png"
+  },
+  {
+    "slug": "cowboy-safari",
+    "pageName": "cowboy-safari",
+    "name": "Cowboy Safari",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/cowboy-safari/screenshot.png"
+  },
+  {
+    "slug": "wacky-flip",
+    "pageName": "wacky-flip",
+    "name": "Wacky Flip",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/wacky-flip/screenshot.png"
+  },
+  {
+    "slug": "tap-road",
+    "pageName": "tap-road",
+    "name": "Tap Road",
+    "categories": [
+      "Featured Games",
+      "Browser Games"
+    ],
+    "screenshotUrl": "/games/tap-road/screenshot.webp"
+  },
+  {
+    "slug": "ragdoll-playground",
+    "pageName": "ragdoll-playground",
+    "name": "Ragdoll Playground",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/ragdoll-playground/screenshot.png"
+  },
+  {
+    "slug": "street-wheelie",
+    "pageName": "street-wheelie",
+    "name": "Street Wheelie",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/street-wheelie/screenshot.png"
+  }
+]

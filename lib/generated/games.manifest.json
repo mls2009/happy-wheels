@@ -1,0 +1,131 @@
+[
+  {
+    "slug": "escape-road",
+    "name": "Escape Road",
+    "pageName": "escape-road",
+    "categories": [
+      "New Games"
+    ],
+    "screenshotUrl": "/games/escape-road/screenshot.webp",
+    "iframeUrl": "https://1games.io/game/escape-road/",
+    "createdTime": "2025-01-28T19:46:00.000Z",
+    "updatedTime": "2025-01-28T19:46:00.000Z"
+  },
+  {
+    "slug": "bike-xtreme",
+    "name": "Bike Xtreme",
+    "pageName": "bike-xtreme",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/bike-xtreme/screenshot.png",
+    "iframeUrl": "https://game.azgame.io/bike-xtreme/",
+    "createdTime": "2026-05-18T01:47:37.5391Z",
+    "updatedTime": "2026-05-18T01:47:37.5391Z"
+  },
+  {
+    "slug": "moto-x3m",
+    "name": "Moto X3M",
+    "pageName": "moto-x3m",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/moto-x3m/screenshot.png",
+    "iframeUrl": "https://azgames.io/moto-x3m.embed",
+    "createdTime": "2026-05-18T01:55:34.8866Z",
+    "updatedTime": "2026-05-18T01:55:34.8866Z"
+  },
+  {
+    "slug": "slope",
+    "name": "Slope",
+    "pageName": "slope",
+    "categories": [
+      "Featured Games",
+      "Browser Games"
+    ],
+    "screenshotUrl": "/games/slope/screenshot.png",
+    "iframeUrl": "https://azgames.io/slope.embed",
+    "createdTime": "2026-05-18T01:58:39.8126Z",
+    "updatedTime": "2026-05-18T01:58:39.8126Z"
+  },
+  {
+    "slug": "subway-surfers",
+    "name": "Subway Surfers",
+    "pageName": "subway-surfers",
+    "categories": [
+      "Featured Games",
+      "Browser Games"
+    ],
+    "screenshotUrl": "/games/subway-surfers/screenshot.png",
+    "iframeUrl": "https://azgames.io/subway-surfers.embed",
+    "createdTime": "2026-05-18T02:28:46.2867Z",
+    "updatedTime": "2026-05-18T02:28:46.2867Z"
+  },
+  {
+    "slug": "cowboy-safari",
+    "name": "Cowboy Safari",
+    "pageName": "cowboy-safari",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/cowboy-safari/screenshot.png",
+    "iframeUrl": "https://gamea.azgame.io/cowboy-safari/",
+    "createdTime": "2026-05-18T02:38:58.4005Z",
+    "updatedTime": "2026-05-18T02:38:58.4005Z"
+  },
+  {
+    "slug": "wacky-flip",
+    "name": "Wacky Flip",
+    "pageName": "wacky-flip",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/wacky-flip/screenshot.png",
+    "iframeUrl": "https://game.azgame.io/wacky-flip/",
+    "createdTime": "2026-05-18T02:43:43.7323Z",
+    "updatedTime": "2026-05-18T02:43:43.7323Z"
+  },
+  {
+    "slug": "tap-road",
+    "name": "Tap Road",
+    "pageName": "tap-road",
+    "categories": [
+      "Featured Games",
+      "Browser Games"
+    ],
+    "screenshotUrl": "/games/tap-road/screenshot.webp",
+    "iframeUrl": "https://azgames.io/tap-road.embed",
+    "createdTime": "2026-05-18T02:48:24.5170Z",
+    "updatedTime": "2026-05-18T02:48:24.5170Z"
+  },
+  {
+    "slug": "ragdoll-playground",
+    "name": "Ragdoll Playground",
+    "pageName": "ragdoll-playground",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/ragdoll-playground/screenshot.png",
+    "iframeUrl": "https://game.azgame.io/ragdoll-playground/",
+    "createdTime": "2026-05-18T03:03:12.3244Z",
+    "updatedTime": "2026-05-18T03:03:12.3244Z"
+  },
+  {
+    "slug": "street-wheelie",
+    "name": "Street Wheelie",
+    "pageName": "street-wheelie",
+    "categories": [
+      "Featured Games",
+      "Stunt Games"
+    ],
+    "screenshotUrl": "/games/street-wheelie/screenshot.png",
+    "iframeUrl": "https://game.azgame.io/street-wheelie/",
+    "createdTime": "2026-05-18T03:09:06.4757Z",
+    "updatedTime": "2026-05-18T03:09:06.4757Z"
+  }
+]

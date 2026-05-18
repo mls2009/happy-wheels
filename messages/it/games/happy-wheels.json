@@ -1,0 +1,84 @@
+{
+  "happy-wheels": {
+    "title": "Happy Wheels | Play Online",
+    "slogan": "Chaos, crashes, and stunt survival",
+    "description": "Play Happy Wheels online. Experience the chaotic physics-based stunt game with quirky characters and dangerous obstacle courses.",
+    "Loading": {
+      "title": "Loading Happy Wheels..."
+    },
+    "loadingTitle": "Loading Happy Wheels...",
+    "Navbar": {
+      "title": "Nav"
+    },
+    "Common": {
+      "createAt": "Create At",
+      "guide": "Guide",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfServices": "Terms of Services",
+      "text": "Content",
+      "help": "Help",
+      "friendlyLinks": "Friendly Links",
+      "articleList": "Article List",
+      "home": "Home",
+      "next": "Next",
+      "previous": "Previous"
+    },
+    "HomeIframe": {
+      "title": "Play Happy Wheels",
+      "description": "Enjoy this exciting Happy Wheels game",
+      "iframeTitle": "Game Preview",
+      "fullscreenButton": "Fullscreen",
+      "shareButton": "Share",
+      "urlCopied": "URL copied to clipboard!",
+      "downloadGame": "Download Game",
+      "playGame": "Play Game"
+    },
+    "HomeFeatures": {
+      "gameTitle": "Happy Wheels | Physics Stunt Game",
+      "whatIsTitle": "What is Happy Wheels?",
+      "whatIsDescription": "Experience the ultimate Happy Wheels adventure",
+      "howToPlayTitle": "How to Play Happy Wheels",
+      "howToPlayStep1": "Launch the Game: Access it online and get started instantly.",
+      "howToPlayStep2": "Master the Controls: Learn the intuitive control system.",
+      "howToPlayStep3": "Achieve Victory: Complete challenges and reach new heights.",
+      "keyFeaturesTitle": "Key Features of Happy Wheels",
+      "feature1Title": "Engaging Gameplay",
+      "feature1Description": "Experience immersive and challenging gameplay mechanics.",
+      "feature2Title": "Stunning Graphics",
+      "feature2Description": "Enjoy high-quality visuals and smooth animations.",
+      "feature3Title": "Progressive Difficulty",
+      "feature3Description": "Master increasingly challenging levels and obstacles.",
+      "feature4Title": "Free to Play",
+      "feature4Description": "Enjoy unlimited gaming challenges and entertainment without restrictions."
+    },
+    "HomeFAQs": {
+      "title": "FAQs about Happy Wheels"
+    },
+    "HomeRelatedVideo": {
+      "title": "Game Video"
+    },
+    "HomeRecommendation": {
+      "title": "Recommends"
+    },
+    "HomeComments": {
+      "title": "Comments on Happy Wheels"
+    },
+    "GamePage": {
+      "title": "All Games",
+      "description": "All Games",
+      "games": "Games"
+    },
+    "CategoryPage": {
+      "categories": "Categories",
+      "noCategories": "No categories found",
+      "viewMore": "View More",
+      "page": "Page"
+    },
+    "faqs": [
+      {
+        "question": "How do I control my player in Happy Wheels?",
+        "answer": "Use the arrow keys to move and balance."
+      }
+    ]
+  }
+}

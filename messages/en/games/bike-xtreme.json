@@ -1,0 +1,104 @@
+{
+  "bike-xtreme": {
+    "title": "Bike Xtreme | Mountain Bike Racing Game",
+    "slogan": "Conquer the trails, master the tricks.",
+    "description": "Play Bike Xtreme, a free physics-based mountain bike racing game. Perform tricks, unlock tracks, and upgrade gear in this HTML5 browser game.",
+    "Loading": {
+      "title": "Loading Bike Xtreme..."
+    },
+    "loadingTitle": "Loading Bike Xtreme...",
+    "Navbar": {
+      "title": "Nav"
+    },
+    "Common": {
+      "createAt": "Create At",
+      "guide": "Guide",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfServices": "Terms of Services",
+      "text": "Content",
+      "help": "Help",
+      "friendlyLinks": "Friendly Links",
+      "articleList": "Article List",
+      "home": "Home",
+      "next": "Next",
+      "previous": "Previous"
+    },
+    "HomeIframe": {
+      "title": "Play Bike Xtreme",
+      "description": "Conquer the trails, master the tricks.",
+      "iframeTitle": "Game Preview",
+      "fullscreenButton": "Fullscreen",
+      "shareButton": "Share",
+      "urlCopied": "URL copied to clipboard!",
+      "downloadGame": "Download Game",
+      "playGame": "Play Game"
+    },
+    "HomeFeatures": {
+      "gameTitle": "Bike Xtreme | Mountain Bike Racing Game",
+      "whatIsTitle": "What is Bike Xtreme?",
+      "whatIsDescription": "Bike Xtreme is a physics-based mountain bike racing game where you ride rugged trails, perform tricks, and upgrade gear.",
+      "howToPlayTitle": "How to Play Bike Xtreme",
+      "howToPlayStep1": "Launch the Game: Access it online and get started instantly.",
+      "howToPlayStep2": "Master the Controls: Learn the intuitive control system.",
+      "howToPlayStep3": "Achieve Victory: Complete challenges and reach new heights.",
+      "keyFeaturesTitle": "Key Features of Bike Xtreme",
+      "feature1Title": "Engaging Gameplay",
+      "feature1Description": "Experience immersive and challenging gameplay mechanics.",
+      "feature2Title": "Stunning Graphics",
+      "feature2Description": "Enjoy high-quality visuals and smooth animations.",
+      "feature3Title": "Progressive Difficulty",
+      "feature3Description": "Master increasingly challenging levels and obstacles.",
+      "feature4Title": "Free to Play",
+      "feature4Description": "Enjoy unlimited gaming challenges and entertainment without restrictions."
+    },
+    "HomeFAQs": {
+      "title": "FAQs about Bike Xtreme"
+    },
+    "HomeRelatedVideo": {
+      "title": "Game Video"
+    },
+    "HomeRecommendation": {
+      "title": "Recommends"
+    },
+    "HomeComments": {
+      "title": "Comments on Bike Xtreme"
+    },
+    "GamePage": {
+      "title": "All Games",
+      "description": "All Games",
+      "games": "Games"
+    },
+    "CategoryPage": {
+      "categories": "Categories",
+      "noCategories": "No categories found",
+      "viewMore": "View More",
+      "page": "Page"
+    },
+    "faqs": [
+      {
+        "question": "Can I play Bike Xtreme with friends in multiplayer mode?",
+        "answer": "All the browser versions documented on portals like TrafficRoad and Wheelie Life describe Bike Xtreme as a single-player physics-based driving game, with no mention of online or local multiplayer modes. So for the specific browser Bike Xtreme covered here, you play solo and compete mainly against your own scores and unlocked trails."
+      },
+      {
+        "question": "What are the best strategies for winning in Bike Xtreme?",
+        "answer": "Within this game, 'winning' generally means finishing tougher trails without crashing and earning enough points to unlock new trails and upgrades. The most effective strategies supported by the official descriptions are: Focus on balance and control first by managing speed with Up/Down and keeping your lean steady with Left/Right to avoid tipping over on ramps and steep slopes. Use terrain features like ramps and jumps to perform tricks, since tricks are explicitly rewarded with points and additional challenges. Spend earned points on gear upgrades that improve speed, stability, and handling, choosing upgrades that match the obstacles you’re struggling with (e.g., more stability for rough trails). Advance trails progressively: master earlier trails and use them to practice and farm points before tackling the hardest routes."
+      },
+      {
+        "question": "What are the main mission types in Bike Xtreme?",
+        "answer": "Bike Xtreme does not use separate 'mission types' the way some story-based games do; instead, it is structured around mountain trails of increasing difficulty. Each trail is effectively a mission where your objectives are to navigate the terrain without crashing, perform tricks for points, and reach the end so you can unlock more difficult trails and gear upgrades."
+      },
+      {
+        "question": "Is Bike Xtreme free to play?",
+        "answer": "Yes. Browser portals such as Soflo Wheelie Life, Wheelie Life, TrafficRoad, and similar sites explicitly advertise Bike Xtreme as a free online game you can play in your browser. There is no mention of required purchases to access the core gameplay; monetization, if any, is typically through the hosting site (for example, ads), not paywalls around tracks."
+      },
+      {
+        "question": "Do I need to download or install anything to play Bike Xtreme?",
+        "answer": "For the browser-based Bike Xtreme featured on sites like TrafficRoad and Soflo Wheelie Life, you do not need to download or install anything; these versions run directly in desktop and mobile browsers using HTML5. You just visit the site, search for 'Bike Xtreme,' click Play, and the game loads in-page. There is also an Android side-scrolling bike game called 'Bike Xtreme' by a mobile developer, which does require installation via the Google Play Store, but that is a different version from the browser game covered here."
+      },
+      {
+        "question": "Is Bike Xtreme suitable for beginners?",
+        "answer": "Bike Xtreme is not a battle royale; it is a single-player physics-based mountain biking game focused on trail riding, tricks, and progression. That said, it is explicitly described as offering easier trails for learning the controls and mechanics, with difficulty ramping up as you unlock new routes, which makes it very suitable for beginners to physics-based driving and biking games. If your goal is to get comfortable with timing, terrain reading, and movement in a low-pressure environment before jumping into competitive shooters or battle royale titles, Bike Xtreme is a gentle, skill-focused starting point."
+      }
+    ]
+  }
+}

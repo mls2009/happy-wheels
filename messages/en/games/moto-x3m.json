@@ -1,0 +1,104 @@
+{
+  "moto-x3m": {
+    "title": "Moto X3M | Stunt Bike Racing Game",
+    "slogan": "Race, Flip, and Survive the Ultimate Stunt Track!",
+    "description": "Play Moto X3M, a physics-based dirt bike racing game with obstacle-filled tracks, star ratings, and unlockable bikes. Master flips and speed control in this addictive stunt game.",
+    "Loading": {
+      "title": "Loading Moto X3M..."
+    },
+    "loadingTitle": "Loading Moto X3M...",
+    "Navbar": {
+      "title": "Nav"
+    },
+    "Common": {
+      "createAt": "Create At",
+      "guide": "Guide",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfServices": "Terms of Services",
+      "text": "Content",
+      "help": "Help",
+      "friendlyLinks": "Friendly Links",
+      "articleList": "Article List",
+      "home": "Home",
+      "next": "Next",
+      "previous": "Previous"
+    },
+    "HomeIframe": {
+      "title": "Play Moto X3M",
+      "description": "Race, Flip, and Survive the Ultimate Stunt Track!",
+      "iframeTitle": "Game Preview",
+      "fullscreenButton": "Fullscreen",
+      "shareButton": "Share",
+      "urlCopied": "URL copied to clipboard!",
+      "downloadGame": "Download Game",
+      "playGame": "Play Game"
+    },
+    "HomeFeatures": {
+      "gameTitle": "Moto X3M | Stunt Bike Racing Game",
+      "whatIsTitle": "What is Moto X3M?",
+      "whatIsDescription": "Moto X3M is a fast-paced physics bike game where you race through deadly traps, loops, and jumps to earn stars and unlock new bikes across hundreds of levels.",
+      "howToPlayTitle": "How to Play Moto X3M",
+      "howToPlayStep1": "Launch the Game: Access it online and get started instantly.",
+      "howToPlayStep2": "Master the Controls: Learn the intuitive control system.",
+      "howToPlayStep3": "Achieve Victory: Complete challenges and reach new heights.",
+      "keyFeaturesTitle": "Key Features of Moto X3M",
+      "feature1Title": "Engaging Gameplay",
+      "feature1Description": "Experience immersive and challenging gameplay mechanics.",
+      "feature2Title": "Stunning Graphics",
+      "feature2Description": "Enjoy high-quality visuals and smooth animations.",
+      "feature3Title": "Progressive Difficulty",
+      "feature3Description": "Master increasingly challenging levels and obstacles.",
+      "feature4Title": "Free to Play",
+      "feature4Description": "Enjoy unlimited gaming challenges and entertainment without restrictions."
+    },
+    "HomeFAQs": {
+      "title": "FAQs about Moto X3M"
+    },
+    "HomeRelatedVideo": {
+      "title": "Game Video"
+    },
+    "HomeRecommendation": {
+      "title": "Recommends"
+    },
+    "HomeComments": {
+      "title": "Comments on Moto X3M"
+    },
+    "GamePage": {
+      "title": "All Games",
+      "description": "All Games",
+      "games": "Games"
+    },
+    "CategoryPage": {
+      "categories": "Categories",
+      "noCategories": "No categories found",
+      "viewMore": "View More",
+      "page": "Page"
+    },
+    "faqs": [
+      {
+        "question": "Can I play Moto X3M with friends in multiplayer mode?",
+        "answer": "Moto X3M is a single‑player time‑trial stunt racer with no built‑in multiplayer mode. While you cannot race head‑to‑head online or locally, you can compete informally by comparing your times and star ratings with friends outside the game."
+      },
+      {
+        "question": "What are the best strategies for winning in Moto X3M?",
+        "answer": "Control your speed instead of holding full throttle; slow down before obstacles. Use leaning to stabilize the bike on slopes. Perform flips when possible as each one cuts 0.5 seconds from your time. Replay levels to learn layouts and memorize trap positions; checkpoints let you practice difficult segments repeatedly."
+      },
+      {
+        "question": "What are the main mission types in Moto X3M?",
+        "answer": "Moto X3M does not have narrative missions. Instead, it consists of levels where your goal is to reach the finish line as quickly as possible while navigating loops, crushers, and saws. You earn a 0–3 star rating per level based on your time. The browser version has 22 levels, while the mobile version expands this to over 250 levels across themed packs."
+      },
+      {
+        "question": "Is this game free to play?",
+        "answer": "The classic web version of Moto X3M is free on sites like Coolmath Games and FreezeNova. Mobile versions on the App Store and Google Play may be free‑to‑download with ads and in‑app purchases, or available for a small one‑time fee, depending on region."
+      },
+      {
+        "question": "Do I need to download or install anything to play Moto X3M?",
+        "answer": "No download is required to play the browser version, which runs as an HTML5 game in modern browsers. For the official mobile version, you must install the app from Google Play or the App Store, which allows offline play with extra levels and vehicles."
+      },
+      {
+        "question": "Is Moto X3M suitable for beginners?",
+        "answer": "Yes, Moto X3M is very suitable for beginners to physics‑based racing games. Early levels are simple, controls use only four keys, and generous checkpoints encourage learning through repeated attempts. It helps build timing, spatial awareness, and risk management skills before progressing to more complex multiplayer titles."
+      }
+    ]
+  }
+}

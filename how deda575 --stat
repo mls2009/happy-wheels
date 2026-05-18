@@ -1,0 +1,367 @@
+[1mdiff --git a/app/[locale]/(public)/layout.tsx b/app/[locale]/(public)/layout.tsx[m
+[1mindex 8bf23b5..fc82b55 100644[m
+[1m--- a/app/[locale]/(public)/layout.tsx[m
+[1m+++ b/app/[locale]/(public)/layout.tsx[m
+[36m@@ -53,7 +53,7 @@[m [mexport default async function LocaleLayout({ children, params }: Props) {[m
+       <NextUIProvider>[m
+       <SidebarProvider>[m
+         <Toaster />[m
+[31m-        <Navbar items={navbars} />[m
+[32m+[m[32m        <Navbar />[m
+         {children}[m
+         <Footer items={navbars} />[m
+         {!isDev && ([m
+[1mdiff --git a/app/[locale]/(public)/page.tsx b/app/[locale]/(public)/page.tsx[m
+[1mindex 1ba61fe..94f930b 100644[m
+[1m--- a/app/[locale]/(public)/page.tsx[m
+[1m+++ b/app/[locale]/(public)/page.tsx[m
+[36m@@ -19,12 +19,18 @@[m [mimport { getHomeSettings } from '@/lib/utils/game-box-settings';[m
+ import IframeTopSlot from '@/lib/components/slot/iframe-top-slot';[m
+ import IframeBottomSlot from '@/lib/components/slot/iframe-bottom-slot';[m
+ import matter from 'gray-matter';[m
+[32m+[m[32mimport { getCompleteLocales } from '@/lib/utils/content-completeness';[m
+ type Props = {[m
+   params: Promise<{ locale: string }>;[m
+ };[m
+ [m
+[31m-export function generateStaticParams() {[m
+[31m-  return locales.map((locale) => ({ locale }));[m
+[32m+[m[32mexport async function generateStaticParams() {[m
+[32m+[m[32m  // 只生成有完整内容的语言版本[m
+[32m+[m[32m  const completeLocales = await getCompleteLocales();[m
+[32m+[m[41m  [m
+[32m+[m[32m  console.log(`🏠 生成主页面: ${completeLocales.join(', ')}`);[m
+[32m+[m[41m  [m
+[32m+[m[32m  return completeLocales.map((locale) => ({ locale }));[m
+ }[m
+ [m
+ export async function generateMetadata({ params }: Props): Promise<Metadata> {[m
+[1mdiff --git a/lib/components/games-template/page.tsx b/lib/components/games-template/page.tsx[m
+[1mindex 748ac81..9da1a7d 100644[m
+[1m--- a/lib/components/games-template/page.tsx[m
+[1m+++ b/lib/components/games-template/page.tsx[m
+[36m@@ -19,12 +19,20 @@[m [mimport { getHomeSettings } from '@/lib/utils/game-box-settings';[m
+ import matter from 'gray-matter';[m
+ import IframeTopSlot from '@/lib/components/slot/iframe-top-slot';[m
+ import IframeBottomSlot from '@/lib/components/slot/iframe-bottom-slot';[m
+[32m+[m[32mimport { getCompleteLocales } from '@/lib/utils/content-completeness';[m
+[32m+[m
+ type Props = {[m
+   params: Promise<{ locale: string }>;[m
+ };[m
+ [m
+[31m-export function generateStaticParams() {[m
+[31m-  return locales.map((locale) => ({ locale }));[m
+[32m+[m[32mexport async function generateStaticParams() {[m
+[32m+[m[32m  // 只生成有完整内容的语言版本[m
+[32m+[m[32m  const completeLocales = await getCompleteLocales();[m
+[32m+[m[41m  [m
+[32m+[m[32m  console.log(`🎯 生成游戏页面: ${completeLocales.join(', ')}`);[m
+[32m+[m[32m  console.log(`❌ 跳过不完整语言: ${locales.filter(l => !completeLocales.includes(l)).join(', ')}`);[m
+[32m+[m[41m  [m
+[32m+[m[32m  return completeLocales.map((locale) => ({ locale }));[m
+ }[m
+ [m
+ export async function generateMetadata({ params }: Props): Promise<Metadata> {[m
+[1mdiff --git a/lib/components/navbar.tsx b/lib/components/navbar.tsx[m
+[1mindex 409c4fb..f98e459 100644[m
+[1m--- a/lib/components/navbar.tsx[m
+[1m+++ b/lib/components/navbar.tsx[m
+[36m@@ -1,226 +1,133 @@[m
+ 'use client';[m
+ [m
+[31m-import { LocaleDropdown } from '@/lib/components/locale-dropdown';[m
+[31m-import { siteConfig } from '@/lib/config/site';[m
+[31m-import { Link } from '@/lib/i18n/navigation';[m
+[32m+[m[32mimport { useState, useEffect } from 'react';[m
+ import { Button } from '@/lib/ui/components/button';[m
+[31m-import * as NavigationMenu from '@radix-ui/react-navigation-menu';[m
+ import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/lib/ui/components/sheet';[m
+[31m-import { cn } from '@/lib/utils/commons';[m
+[31m-import { Menu, ChevronDown, X } from 'lucide-react';[m
+[32m+[m[32mimport { Menu, Globe, X } from 'lucide-react';[m
+ import { useLocale, useTranslations } from 'next-intl';[m
+[31m-import { usePathname } from 'next/navigation';[m
+[31m-import React from 'react';[m
+[31m-import { NavbarItem } from '../types';[m
+[32m+[m[32mimport { localeNames, locales } from '@/lib/i18n/locales';[m
+[32m+[m[32mimport { getCompleteLocales } from '@/lib/utils/content-completeness';[m
+[32m+[m[32mimport { useRouter } from 'next/navigation';[m
+ [m
+[31m-interface NavItem {[m
+[31m-  title: string;[m
+[31m-  href: string;[m
+[31m-  icon?: string;[m
+[31m-  children?: NavItem[];[m
+[31m-}[m
+[31m-[m
+[31m-export default function AppNavbar({ items }: { items: NavbarItem[] }) {[m
+[32m+[m[32mexport default function Navbar() {[m
+[32m+[m[32m  const [isOpen, setIsOpen] = useState(false);[m
+[32m+[m[32m  const [completeLocales, setCompleteLocales] = useState<string[]>([]);[m
+[32m+[m[32m  const locale = useLocale();[m
+   const nt = useTranslations('Navbar');[m
+   const t = useTranslations();[m
+[31m-  const [isMenuOpen, setIsMenuOpen] = React.useState(false);[m
+[31m-  const [openItems, setOpenItems] = React.useState<string[]>([]);[m
+[31m-  const pathname = usePathname();[m
+[31m-  const locale = useLocale();[m
+[31m-[m
+[31m-  const isActive = (href: string) => pathname === href;[m
+[31m-[m
+[31m-  const toggleSubmenu = (title: string) => {[m
+[31m-    setOpenItems((prev) => (prev.includes(title) ? prev.filter((item) => item !== title) : [...prev, title]));[m
+[31m-  };[m
+[31m-  const logoUrl = siteConfig.logoUrl ? siteConfig.logoUrl : '/logo.svg';[m
+[32m+[m[32m  const router = useRouter();[m
+ [m
+[31m-  const handleLocaleChange = (value: string) => {[m
+[31m-    // implement locale change logic here[m
+[31m-  };[m
+[32m+[m[32m  useEffect(() => {[m
+[32m+[m[32m    // 获取有完整内容的语言列表[m
+[32m+[m[32m    const fetchCompleteLocales = async () => {[m
+[32m+[m[32m      try {[m
+[32m+[m[32m        const complete = await getCompleteLocales();[m
+[32m+[m[32m        setCompleteLocales(complete);[m
+[32m+[m[32m      } catch (error) {[m
+[32m+[m[32m        console.error('Failed to fetch complete locales:', error);[m
+[32m+[m[32m        // 如果获取失败，默认显示所有语言[m
+[32m+[m[32m        setCompleteLocales([...locales]);[m
+[32m+[m[32m      }[m
+[32m+[m[32m    };[m
+[32m+[m[41m    [m
+[32m+[m[32m    fetchCompleteLocales();[m
+[32m+[m[32m  }, []);[m
+ [m
+[31m-  const localeNames = {[m
+[31m-    // implement locale names here[m
+[32m+[m[32m  const handleLanguageChange = (targetLocale: string) => {[m
+[32m+[m[32m    if (completeLocales.includes(targetLocale)) {[m
+[32m+[m[32m      router.push(`/${targetLocale}`);[m
+[32m+[m[32m      setIsOpen(false);[m
+[32m+[m[32m    }[m
+[32m+[m[32m    // 如果语言不完整，点击无反应[m
+   };[m
+ [m
+   return ([m
+[31m-    <header className="sticky top-0 z-50 w-full border-b border-border bg-navbar backdrop-blur supports-[backdrop-filter]:bg-navbar/95">[m
+[31m-      <div className="container flex h-16 items-center px-4">[m
+[31m-        <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>[m
+[31m-          <SheetTrigger asChild className="md:hidden">[m
+[31m-            <Button variant="ghost" className="text-navbar-foreground">[m
+[31m-              <Menu className="h-6 w-6" />[m
+[31m-            </Button>[m
+[31m-          </SheetTrigger>[m
+[31m-          <SheetContent[m
+[31m-            side="left"[m
+[31m-            className="w-[300px] sm:w-[400px] bg-navbar/95 backdrop-blur supports-[backdrop-filter]:bg-navbar/60"[m
+[31m-          >[m
+[31m-            <SheetHeader>[m
+[31m-              <SheetTitle className="text-navbar-foreground">{nt('title')}</SheetTitle>[m
+[31m-            </SheetHeader>[m
+[31m-            <div className="flex flex-col gap-4 py-4">[m
+[31m-              {items.map((item) => ([m
+[31m-                <div key={item.title}>[m
+[31m-                  {item.children ? ([m
+[31m-                    <div className="flex flex-col gap-2">[m
+[31m-                      <button[m
+[31m-                        onClick={(e) => {[m
+[31m-                          e.preventDefault();[m
+[31m-                          e.stopPropagation();[m
+[31m-                          toggleSubmenu(item.title);[m
+[31m-                        }}[m
+[31m-                        type="button"[m
+[31m-                        className="flex items-center justify-between px-4 py-2 text-sm font-medium text-navbar-foreground/80 hover:text-navbar-foreground transition-colors"[m
+[31m-                      >[m
+[31m-                        <span>{item.title}</span>[m
+[31m-                        <ChevronDown[m
+[31m-                          className={cn([m
+[31m-                            'h-4 w-4 transition-transform duration-200',[m
+[31m-                            openItems.includes(item.title) ? 'rotate-180' : '',[m
+[31m-                          )}[m
+[31m-                        />[m
+[31m-                      </button>[m
+[31m-                      <div[m
+[31m-                        className={cn([m
+[31m-                          'ml-4 flex flex-col gap-2 overflow-hidden transition-all duration-200',[m
+[31m-                          openItems.includes(item.title) ? 'max-h-[500px] opacity-100' : 'max-h-0 opacity-0',[m
+[31m-                        )}[m
+[31m-                      >[m
+[31m-                        {item.children.map((child) => ([m
+[31m-                            <a key={child.href}[m
+[31m-                              href={child.href}[m
+[31m-                              className={cn([m
+[31m-                                'flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-md text-navbar-foreground/80',[m
+[31m-                                'hover:bg-navbar-foreground/10 hover:text-navbar-foreground transition-colors',[m
+[31m-                                isActive(child.href) && 'bg-navbar-foreground/10 text-navbar-foreground',[m
+[31m-                              )}[m
+[31m-                              // 其他普通的 <a> 标签属性，比如 target[m
+[31m-                              target={child.href.startsWith('http') ? '_blank' : '_self'}[m
+[31m-                              rel={child.href.startsWith('http') ? 'noopener noreferrer' : undefined}[m
+[31m-                              onClick={(e) => {[m
+[31m-                                setIsMenuOpen(false);[m
+[31m-                              }}[m
+[31m-                            >[m
+[31m-                              {child.title}[m
+[31m-                            </a>[m
+[31m-                        ))}[m
+[31m-                      </div>[m
+[31m-                    </div>[m
+[31m-                  ) : ([m
+[31m-                      <a key={item.href}[m
+[31m-                        href={item.href}[m
+[31m-                        className={cn([m
+[31m-                          'flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-md text-navbar-foreground/80',[m
+[31m-                          'hover:bg-navbar-foreground/10 hover:text-navbar-foreground transition-colors',[m
+[31m-                          isActive(item.href) && 'bg-navbar-foreground/10 text-navbar-foreground',[m
+[31m-                        )}[m
+[31m-                        // 其他普通的 <a> 标签属性，比如 target[m
+[31m-                        target={item.href.startsWith('http') ? '_blank' : '_self'}[m
+[31m-                        rel={item.href.startsWith('http') ? 'noopener noreferrer' : undefined}[m
+[31m-                      >[m
+[31m-                        {item.title}[m
+[31m-                      </a>[m
+[31m-                  )}[m
+[31m-                </div>[m
+[31m-              ))}[m
+[31m-              <div className="px-4 py-2">[m
+[31m-                <LocaleDropdown />[m
+[31m-              </div>[m
+[31m-            </div>[m
+[31m-          </SheetContent>[m
+[31m-        </Sheet>[m
+[31m-[m
+[31m-        <div className="flex items-center gap-6">[m
+[31m-          <Link href="/" className="flex items-center space-x-2 group">[m
+[32m+[m[32m    <nav className="bg-navbar text-navbar-foreground">[m
+[32m+[m[32m      <div className="container mx-auto px-4">[m
+[32m+[m[32m        <div className="flex items-center justify-between h-16">[m
+[32m+[m[32m          {/* Logo */}[m
+[32m+[m[32m          <div className="flex items-center">[m
+             <img[m
+[31m-              src={logoUrl}[m
+[31m-              className="h-10 md:h-14 w-auto rounded-xl"[m
+[32m+[m[32m              src="/logo.png"[m
+               alt={`${t('title')} logo`}[m
+[31m-              width={20}[m
+[31m-              height={20}[m
+[31m-              onError={(e) => {[m
+[31m-                e.currentTarget.style.display = 'none';[m
+[31m-                console.error('Image load failed:', e);[m
+[31m-              }}[m
+[32m+[m[32m              className="h-8 w-auto mr-2"[m
+             />[m
+[31m-            <div>[m
+[31m-              <p className="text-navbar-foreground/80 hover:text-navbar-foreground transition-colors">[m
+[31m-                {siteConfig.name as any}[m
+[31m-              </p>[m
+[32m+[m[32m            <span className="text-xl font-bold">{t('title')}</span>[m
+[32m+[m[32m          </div>[m
+[32m+[m
+[32m+[m[32m          {/* Desktop Navigation */}[m
+[32m+[m[32m          <div className="hidden md:flex items-center space-x-4">[m
+[32m+[m[32m            {/* Language Selector */}[m
+[32m+[m[32m            <div className="relative">[m
+[32m+[m[32m              <Button[m
+[32m+[m[32m                variant="ghost"[m
+[32m+[m[32m                size="sm"[m
+[32m+[m[32m                onClick={() => setIsOpen(!isOpen)}[m
+[32m+[m[32m                className="flex items-center space-x-2"[m
+[32m+[m[32m              >[m
+[32m+[m[32m                <Globe className="h-4 w-4" />[m
+[32m+[m[32m                <span>{localeNames[locale] || locale}</span>[m
+[32m+[m[32m              </Button>[m
+[32m+[m[41m              [m
+[32m+[m[32m              {isOpen && ([m
+[32m+[m[32m                <div className="absolute right-0 mt-2 w-48 bg-white rounded-md shadow-lg py-1 z-50">[m
+[32m+[m[32m                  {locales.map((loc) => ([m
+[32m+[m[32m                    <button[m
+[32m+[m[32m                      key={loc}[m
+[32m+[m[32m                      onClick={() => handleLanguageChange(loc)}[m
+[32m+[m[32m                      className={`w-full text-left px-4 py-2 text-sm hover:bg-gray-100 ${[m
+[32m+[m[32m                        completeLocales.includes(loc)[m[41m [m
+[32m+[m[32m                          ? 'cursor-pointer'[m[41m [m
+[32m+[m[32m                          : 'opacity-50 cursor-not-allowed'[m
+[32m+[m[32m                      }`}[m
+[32m+[m[32m                      disabled={!completeLocales.includes(loc)}[m
+[32m+[m[32m                    >[m
+[32m+[m[32m                      {localeNames[loc] || loc}[m
+[32m+[m[32m                    </button>[m
+[32m+[m[32m                  ))}[m
+[32m+[m[32m                </div>[m
+[32m+[m[32m              )}[m
+             </div>[m
+[31m-          </Link>[m
+[31m-        </div>[m
+[32m+[m[32m          </div>[m
+ [m
+[31m-        <div className="hidden md:flex flex-1 justify-center">[m
+[31m-          <NavigationMenu.Root className="relative">[m
+[31m-            <NavigationMenu.List className="flex gap-2">[m
+[31m-              {items.map((item) => ([m
+[31m-                <NavigationMenu.Item key={item.title} className="relative">[m
+[31m-                  {item.children ? ([m
+[31m-                    <>[m
+[31m-                      <NavigationMenu.Trigger className="group inline-flex h-10 w-max items-center justify-center rounded-md px-4 py-2 text-sm font-medium text-navbar-foreground/80 hover:text-navbar-foreground hover:bg-navbar-foreground/10 transition-colors">[m
+[31m-                        {item.title}[m
+[31m-                        <ChevronDown[m
+[31m-                          className="relative top-[1px] ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180"[m
+[31m-                          aria-hidden="true"[m
+[31m-                        />[m
+[31m-                      </NavigationMenu.Trigger>[m
+[31m-                      <NavigationMenu.Content[m
+[31m-                        className={cn([m
+[31m-                          'absolute top-full left-0 mt-2 w-48 origin-top-left rounded-md bg-navbar/95 backdrop-blur-sm p-2 shadow-lg ring-1 ring-border ring-opacity-5 focus:outline-none',[m
+[31m-                          'data-[motion=from-start]:animate-enterFromLeft',[m
+[31m-                          'data-[motion=from-end]:animate-enterFromRight',[m
+[31m-                          'data-[motion=to-start]:animate-exitToLeft',[m
+[31m-                          'data-[motion=to-end]:animate-exitToRight',[m
+[31m-                        )}[m
+[31m-                      >[m
+[31m-                        {item.children.map((child) => ([m
+[31m-                            <a key={child.href}[m
+[31m-                              href={child.href}[m
+[31m-                              className={cn([m
+[31m-                                'group inline-flex h-10 w-max items-center justify-center rounded-md px-4 py-2',[m
+[31m-                                'text-sm font-medium text-navbar-foreground/80 transition-colors',[m
+[31m-                                'hover:bg-navbar-foreground/10 hover:text-navbar-foreground',[m
+[31m-                                isActive(child.href) && 'bg-navbar-foreground/10 text-navbar-foreground',[m
+[31m-                              )}[m
+[31m-                              // 其他普通的 <a> 标签属性，比如 target[m
+[31m-                              target={child.href.startsWith('http') ? '_blank' : '_self'}[m
+[31m-                              rel={child.href.startsWith('http') ? 'noopener noreferrer' : undefined}[m
+[31m-                            >[m
+[31m-                              {child.title}[m
+[31m-                            </a>[m
+[31m-                        ))}[m
+[31m-                      </NavigationMenu.Content>[m
+[31m-                    </>[m
+[31m-                  ) : ([m
+[31m-                      <a key={item.href}[m
+[31m-                        href={item.href}[m
+[31m-                        className={cn([m
+[31m-                          'group inline-flex h-10 w-max items-center justify-center rounded-md px-4 py-2',[m
+[31m-                          'text-sm font-medium text-navbar-foreground/80 transition-colors',[m
+[31m-                          'hover:bg-navbar-foreground/10 hover:text-navbar-foreground',[m
+[31m-                          isActive(item.href) && 'bg-navbar-foreground/10 text-navbar-foreground',[m
+[31m-                        )}[m
+[31m-                        // 其他普通的 <a> 标签属性，比如 target[m
+[31m-                        target={item.href.startsWith('http') ? '_blank' : '_self'}[m
+[31m-                        rel={item.href.startsWith('http') ? 'noopener noreferrer' : undefined}[m
+[32m+[m[32m          {/* Mobile Menu */}[m
+[32m+[m[32m          <div className="md:hidden">[m
+[32m+[m[32m            <Sheet>[m
+[32m+[m[32m              <SheetTrigger asChild>[m
+[32m+[m[32m                <Button variant="ghost" size="sm">[m
+[32m+[m[32m                  <Menu className="h-6 w-6" />[m
+[32m+[m[32m                </Button>[m
+[32m+[m[32m              </SheetTrigger>[m
+[32m+[m[32m              <SheetContent>[m
+[32m+[m[32m                <SheetHeader>[m
+[32m+[m[32m                  <SheetTitle className="text-navbar-foreground">{nt('title')}</SheetTitle>[m
+[32m+[m[32m                </SheetHeader>[m
+[32m+[m[41m                [m
+[32m+[m[32m                {/* Mobile Language Selector */}[m
+[32m+[m[32m                <div className="mt-6">[m
+[32m+[m[32m                  <h3 className="te

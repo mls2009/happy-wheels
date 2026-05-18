@@ -1,0 +1,83 @@
+{
+  "title": "Happy Wheels | Ragdoll Physics Stunt Game",
+  "slogan": "Chaos, crashes, and stunt survival",
+  "description": "Play Happy Wheels online. Experience the chaotic physics-based stunt game with quirky characters and dangerous obstacle courses.",
+  "Loading": {
+    "title": "Loading Happy Wheels..."
+  },
+  "Navbar": {
+    "title": "Navigation"
+  },
+  "Common": {
+    "createAt": "Created At",
+    "guide": "Guide",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfServices": "Terms of Services",
+    "text": "Content",
+    "help": "Help",
+    "friendlyLinks": "Friendly Links",
+    "articleList": "Article List",
+    "home": "Home",
+    "next": "Next",
+    "previous": "Previous",
+    "aboutUs": "About Us",
+    "contactUs": "Contact Us",
+    "dmca": "DMCA",
+    "search": "Search",
+    "showMore": "Show More",
+    "showLess": "Show Less",
+    "viewMore": "View More",
+    "languageSelection": "Select Language"
+  },
+  "HomeIframe": {
+    "title": "Discover Happy Wheels",
+    "description": "Launch into the chaotic world of Happy Wheels directly in your browser. No downloads required!",
+    "iframeTitle": "Happy Wheels Game",
+    "fullscreenButton": "Fullscreen",
+    "shareButton": "Share",
+    "urlCopied": "URL copied to clipboard!",
+    "downloadGame": "Download Happy Wheels",
+    "playGame": "Play Now"
+  },
+  "HomeFeatures": {
+    "gameTitle": "Happy Wheels | Ragdoll Physics Stunt Game",
+    "whatIsTitle": "What is Happy Wheels?",
+    "whatIsDescription": "Happy Wheels is a physics-based obstacle course game where you control various characters on different vehicles. Survive dangerous traps, navigate complex levels, and enjoy the hilarious ragdoll physics.",
+    "howToPlayTitle": "How to Play Happy Wheels",
+    "howToPlayStep1": "Choose Your Character: Select from a cast of unique characters, each with their own vehicle.",
+    "howToPlayStep2": "Navigate the Course: Use arrow keys to move and balance, and special keys for unique abilities.",
+    "howToPlayStep3": "Reach the Finish: Overcome spikes, crushers, and gaps to reach the goal safely (or at least partially intact).",
+    "keyFeaturesTitle": "Key Features of Happy Wheels",
+    "feature1Title": "Ragdoll Physics",
+    "feature1Description": "Experience unpredictable and often hilarious physics-driven interactions and crashes.",
+    "feature2Title": "Diverse Characters",
+    "feature2Description": "Play as a variety of characters, from Wheelchair Guy to Segway Pole.",
+    "feature3Title": "Challenging Levels",
+    "feature3Description": "Master hundreds of creative and lethal obstacle courses.",
+    "feature4Title": "Instant Play",
+    "feature4Description": "Start playing immediately in your browser with no installation needed."
+  },
+  "HomeFAQs": {
+    "title": "FAQs about Happy Wheels"
+  },
+  "HomeRelatedVideo": {
+    "title": "Happy Wheels Gameplay"
+  },
+  "HomeRecommendation": {
+    "title": "Recommended Games"
+  },
+  "HomeComments": {
+    "title": "What Players Say about Happy Wheels"
+  },
+  "GamePage": {
+    "title": "All Games",
+    "description": "All Games",
+    "games": "Games"
+  },
+  "CategoryPage": {
+    "categories": "Categories",
+    "noCategories": "No categories found",
+    "viewMore": "View More",
+    "page": "Page"
+  }
+}

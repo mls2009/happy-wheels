@@ -1,0 +1,47 @@
+{
+  "name": "Moto X3M",
+  "pagePath": "/games/moto-x3m",
+  "pageName": "moto-x3m",
+  "theme": {
+    "headFont": "Arial, sans-serif",
+    "primaryColor": "#ff6b35",
+    "fontColor": "#333333",
+    "backgroundColor": "#ffffff"
+  },
+  "gameType": "iframe",
+  "gameIframeUrl": "https://azgames.io/moto-x3m.embed",
+  "gameRedirectUrl": "",
+  "bgType": "iframe",
+  "bgImage": "",
+  "bgVideo": "",
+  "gameDownload": {
+    "showDownloadButton": true,
+    "downloadUrls": {
+      "ios": "",
+      "android": "",
+      "pc": "",
+      "steam": "",
+      "mac": ""
+    }
+  },
+  "isShowFAQs": true,
+  "isShowVideo": false,
+  "isShowGuide": true,
+  "videos": [],
+  "isShowComments": false,
+  "isShowTweets": false,
+  "useRealTweets": true,
+  "tweets": [],
+  "comments": [],
+  "isShowRecommendation": true,
+  "isShowRightGames": true,
+  "customizeFeatures": true,
+  "screenshotUrl": "/games/moto-x3m/screenshot.png",
+  "categories": [
+    "Featured Games",
+    "Stunt Games"
+  ],
+  "templateType": "single-game",
+  "createdTime": "2026-05-18T01:55:34.8026Z",
+  "updatedTime": "2026-05-18T01:55:34.8026Z"
+}

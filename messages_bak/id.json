@@ -1,0 +1,75 @@
+{
+  "title": "Happy Wheels ($Happy Wheels)",
+  "slogan": "Nikmati petualangan Happy Wheels yang baru ($Happy Wheels)",
+  "description": "Masuk ke dunia musik Happy Wheels dan lepaskan kreativitas Anda! ($Happy Wheels)",
+  "Loading": {
+    "title": "Memuat Happy Wheels..."
+  },
+  "Navbar": {
+    "title": "Navigasi"
+  },
+  "Common": {
+    "createAt": "Dibuat Pada",
+    "guide": "Panduan",
+    "privacyPolicy": "Kebijakan Privasi",
+    "termsOfServices": "Syarat dan Ketentuan Layanan",
+    "text": "Konten",
+    "help": "Bantuan",
+    "friendlyLinks": "Tautan Ramah",
+    "articleList": "Article List",
+    "home": "Home",
+    "next": "Selanjutnya",
+    "previous": "Sebelumnya"
+  },
+  "HomeIframe": {
+    "title": "Temukan Happy Wheels",
+    "description": "Telusuri Happy Wheels langsung di browser Anda. Tidak perlu unduhan - kesenangan musik tanpa batas menanti Anda! ($Happy Wheels)",
+    "iframeTitle": "Pratinjau Happy Wheels",
+    "fullscreenButton": "Layar Penuh",
+    "shareButton": "Bagikan",
+    "urlCopied": "URL telah disalin ke clipboard!",
+    "downloadGame": "Unduh Happy Wheels ($Happy Wheels)",
+    "playGame": "Mainkan Permainan"
+  },
+  "HomeFeatures": {
+    "gameTitle": "Happy Wheels: Perjalanan Musik Baru ($Happy Wheels)",
+    "whatIsTitle": "Apa itu Happy Wheels?",
+    "whatIsDescription": "Happy Wheels adalah game yang dimodifikasi oleh penggemar yang menawarkan penyatuan musik unik dengan suara khusus dan karakter baru. Bergabunglah dengan dunia ritme, vokal, dan melodi yang digabung untuk membuat trek Anda. ($Happy Wheels)",
+    "howToPlayTitle": "Cara Bermain Happy Wheels",
+    "howToPlayStep1": "Luncurkan Game: Akses secara online dan mulai.",
+    "howToPlayStep2": "Pilih Suara: Jelajahi berbagai ritme, efek, dan vokal.",
+    "howToPlayStep3": "Campur & Padankan: Seret suara ke karakter dan inovasi trek Anda.",
+    "keyFeaturesTitle": "Fitur Utama Happy Wheels",
+    "feature1Title": "Gaya Musik Baru",
+    "feature1Description": "Nikmati gaya musik baru dan beragam yang meningkatkan permainan.",
+    "feature2Title": "Kebijakan Bebas Kreatif",
+    "feature2Description": "Nikmati kebebasan kreatif yang lebih luas dengan suara khusus dan karakter.",
+    "feature3Title": "Dioptimalkan untuk Mobile",
+    "feature3Description": "Bermain Happy Wheels dengan lancar di perangkat mobile Anda.",
+    "feature4Title": "Gratis untuk Dimainkan",
+    "feature4Description": "Bermain tanpa batasan - Happy Wheels sepenuhnya gratis! ($Happy Wheels)"
+  },
+  "HomeFAQs": {
+    "title": "Pertanyaan Umum tentang Happy Wheels ($Happy Wheels)"
+  },
+  "HomeRelatedVideo": {
+    "title": "Video Happy Wheels ($Happy Wheels)"
+  },
+  "HomeRecommendation": {
+    "title": "Game yang Direkomendasikan ($Happy Wheels)"
+  },
+  "HomeComments": {
+    "title": "Komentar tentang Happy Wheels ($Happy Wheels)"
+  },
+  "GamePage": {
+    "title": "Semua Permainan",
+    "description": "Semua Permainan",
+    "games": "Permainan"
+  },
+  "CategoryPage": {
+    "categories": "Kategori",
+    "noCategories": "Tidak ada kategori ditemukan",
+    "viewMore": "Lihat Lebih Banyak",
+    "page": "Halaman"
+  }
+}

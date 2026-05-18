@@ -1,0 +1,18 @@
+[33mcommit 949f59a8ed3f9d64bad4a4dfe29f9553f80ada38[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32msnapshot/6898b9[m[33m, [m[1;31morigin/snapshot/6898b9[m[33m)[m
+Author: lisima <malisi2009@126.com>
+Date:   Thu Aug 21 07:17:44 2025 +0800
+
+    添加游戏详情页面包屑导航和游戏标签功能
+
+app/[locale]/(public)/c/[[...page]]/page.tsx
+app/[locale]/(public)/games/Dude Theft Auto/page.tsx
+app/[locale]/(public)/games/page.tsx
+app/[locale]/(public)/page.tsx
+app/[locale]/(public)/search/page.tsx
+lib/components/Breadcrumb.tsx
+lib/components/GameTags.tsx
+lib/components/ScrollToTop.tsx
+lib/components/games-template/c/[[...]]/page.tsx
+lib/components/games-template/page.tsx
+lib/components/layout/AppLayout.tsx
+lib/utils/game-category-finder.ts

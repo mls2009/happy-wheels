@@ -1,0 +1,104 @@
+{
+  "ragdoll-playground": {
+    "title": "Ragdoll Playground | Physics Sandbox Simulation",
+    "slogan": "Create chaos. Break physics. No rules, just fun.",
+    "description": "Ragdoll Playground is a free browser sandbox simulation game with realistic physics, ragdolls, weapons, vehicles, and destruction. Experiment without missions or scores in multiple maps.",
+    "Loading": {
+      "title": "Loading Ragdoll Playground..."
+    },
+    "loadingTitle": "Loading Ragdoll Playground...",
+    "Navbar": {
+      "title": "Nav"
+    },
+    "Common": {
+      "createAt": "Create At",
+      "guide": "Guide",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfServices": "Terms of Services",
+      "text": "Content",
+      "help": "Help",
+      "friendlyLinks": "Friendly Links",
+      "articleList": "Article List",
+      "home": "Home",
+      "next": "Next",
+      "previous": "Previous"
+    },
+    "HomeIframe": {
+      "title": "Play Ragdoll Playground",
+      "description": "Create chaos. Break physics. No rules, just fun.",
+      "iframeTitle": "Game Preview",
+      "fullscreenButton": "Fullscreen",
+      "shareButton": "Share",
+      "urlCopied": "URL copied to clipboard!",
+      "downloadGame": "Download Game",
+      "playGame": "Play Game"
+    },
+    "HomeFeatures": {
+      "gameTitle": "Ragdoll Playground | Physics Sandbox Simulation",
+      "whatIsTitle": "What is Ragdoll Playground?",
+      "whatIsDescription": "Ragdoll Playground is a 2D physics sandbox where you spawn ragdolls, weapons, and vehicles to experiment with collisions, explosions, and chain reactions in open maps.",
+      "howToPlayTitle": "How to Play Ragdoll Playground",
+      "howToPlayStep1": "Launch the Game: Access it online and get started instantly.",
+      "howToPlayStep2": "Master the Controls: Learn the intuitive control system.",
+      "howToPlayStep3": "Achieve Victory: Complete challenges and reach new heights.",
+      "keyFeaturesTitle": "Key Features of Ragdoll Playground",
+      "feature1Title": "Engaging Gameplay",
+      "feature1Description": "Experience immersive and challenging gameplay mechanics.",
+      "feature2Title": "Stunning Graphics",
+      "feature2Description": "Enjoy high-quality visuals and smooth animations.",
+      "feature3Title": "Progressive Difficulty",
+      "feature3Description": "Master increasingly challenging levels and obstacles.",
+      "feature4Title": "Free to Play",
+      "feature4Description": "Enjoy unlimited gaming challenges and entertainment without restrictions."
+    },
+    "HomeFAQs": {
+      "title": "FAQs about Ragdoll Playground"
+    },
+    "HomeRelatedVideo": {
+      "title": "Game Video"
+    },
+    "HomeRecommendation": {
+      "title": "Recommends"
+    },
+    "HomeComments": {
+      "title": "Comments on Ragdoll Playground"
+    },
+    "GamePage": {
+      "title": "All Games",
+      "description": "All Games",
+      "games": "Games"
+    },
+    "CategoryPage": {
+      "categories": "Categories",
+      "noCategories": "No categories found",
+      "viewMore": "View More",
+      "page": "Page"
+    },
+    "faqs": [
+      {
+        "question": "Can I play Ragdoll Playground with friends in multiplayer mode?",
+        "answer": "No. Ragdoll Playground is a single-player sandbox game. The browser version (ragdollplayground.io) and console releases like the Nintendo Switch explicitly state that there is no multiplayer, co-op, or PvP mode. Even PC cloud-streaming services for similar games maintain a single-player experience. If you're looking for social play, this game focuses entirely on solo experimentation."
+      },
+      {
+        "question": "What are the best strategies for winning in Ragdoll Playground?",
+        "answer": "Since there is no win condition or score, 'winning' means maximizing your creative enjoyment. Start on simple maps to learn physics and controls, then use tools like vehicles, gravity controls, time-slow, black hole generators, and medical syringes (available in app/console versions) for elaborate scenarios. Manage performance by deleting unused props to avoid lag. The best strategy is to design experiments like crash tests, explosion chains, or melee arenas that entertain you, focusing on curiosity rather than competition."
+      },
+      {
+        "question": "What are the main mission types in Ragdoll Playground?",
+        "answer": "Ragdoll Playground has no missions, levels, hidden objectives, or secret objects. It is a freeform physics sandbox where all items are accessible from the menu from the start. The game is described as a 'toy box' or 'crash lab' for open-ended experimentation. You create your own goals, such as testing ragdoll reactions to explosions or building complex contraptions, rather than following predefined tasks."
+      },
+      {
+        "question": "Is this game free to play?",
+        "answer": "Yes, there are free options. The browser version on ragdollplayground.io and portals like Miniplay or A-Z Games is free to play, supported by ads with no in-game purchases. However, the Android/Windows app is a free download with in-app ads and possible content purchases (updated as of May 2026), while the Nintendo Switch/PS4 release is a low-cost digital purchase (around £6.49). So, the web sandbox is entirely free; expanded native versions may have a small cost or ads."
+      },
+      {
+        "question": "Do I need to download or install anything to play Ragdoll Playground?",
+        "answer": "For the main web version, no download is needed. Just visit ragdollplayground.io or hosts like Miniplay in a desktop browser, wait for it to load, and click Play. For the Android/Windows app, you must install it from Google Play or the Microsoft Store (supports offline play). For console versions on Nintendo Switch/PlayStation, download from the eShop. If you want a quick try, the browser version is the fastest option without installation."
+      },
+      {
+        "question": "Is Ragdoll Playground suitable for beginners to battle royale games?",
+        "answer": "Ragdoll Playground is not a battle royale—it lacks PvP, shrinking zones, or last-man-standing mechanics. It’s a single-player physics sandbox with graphic violence, so it’s not for kids or casual audiences. However, it is beginner-friendly for physics simulations due to simple drag-and-drop controls and clear UI, helping new players learn experimentation and creative building. But if you aim to prepare for battle royale skills like aiming and tactics, this game focuses on creative chaos instead."
+      }
+    ]
+  }
+}

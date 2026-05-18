@@ -1,0 +1,62 @@
+{
+  "name": "",
+  "slogan": "",
+  "domain": "",
+  "icon": "",
+  "appleIcon": "",
+  "templateType": "",
+  "theme": {
+    "name": "",
+    "headFont": "",
+    "primaryColor": "",
+    "fontColor": "",
+    "backgroundColor": ""
+  },
+  "gaId": "",
+  "clarityId": "",
+  "plausible": "",
+  "navbarItems": [],
+  "gameType": "",
+  "gameIframeUrl": "",
+  "gameRedirectUrl": "",
+  "bgType": "",
+  "bgImage": "",
+  "bgVideo": "",
+  "gameDownload": {
+    "showDownloadButton": false,
+    "downloadUrls": {
+      "ios": "",
+      "android": "",
+      "pc": "",
+      "steam": "",
+      "mac": ""
+    }
+  },
+  "isShowFAQs": false,
+  "isShowVideo": false,
+  "isShowGuide": false,
+  "videos": [],
+  "isShowComments": false,
+  "isShowTweets": false,
+  "useRealTweets": false,
+  "tweets": [],
+  "comments": [],
+  "isShowRecommendation": false,
+  "friendLinks": [],
+  "gameDownloadBg": "",
+  "gameDownloadUrl": "",
+  "faviconBgColor": "",
+  "faviconTextColor": "",
+  "faviconText": "",
+  "enablePromotion": false,
+  "customizeFeatures": false,
+  "customHeadContent": "",
+  "selectedMaterial": {
+    "type": "",
+    "ratio": "",
+    "size": "",
+    "materialUrl": "",
+    "clickUrl": "",
+    "title": ""
+  }
+}

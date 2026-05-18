@@ -1,0 +1,75 @@
+{
+  "title": "Happy Wheels ",
+  "slogan": "Experience the new Happy Wheels adventure",
+  "description": "Dive into the musical world of Happy Wheels and unleash your creativity!",
+  "Loading": {
+    "title": "Loading Happy Wheels..."
+  },
+  "Navbar": {
+    "title": "Navigation"
+  },
+  "Common": {
+    "createAt": "Created At",
+    "guide": "Guide",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfServices": "Terms of Services",
+    "text": "Content",
+    "help": "Help",
+    "friendlyLinks": "Friendly Links",
+    "articleList": "Article List",
+    "home": "Home",
+    "next": "Next",
+    "previous": "Previous"
+  },
+  "HomeIframe": {
+    "title": "Discover Happy Wheels",
+    "description": "",
+    "iframeTitle": "Happy Wheels Preview",
+    "fullscreenButton": "Fullscreen",
+    "shareButton": "Share",
+    "urlCopied": "URL copied to clipboard!",
+    "downloadGame": "Download Happy Wheels",
+    "playGame": "Play Game"
+  },
+  "HomeFeatures": {
+    "gameTitle": "Happy Wheels: A New Musical Journey",
+    "whatIsTitle": "What is Happy Wheels?",
+    "whatIsDescription": "Happy Wheels is a fan-modified game offering unique music-mixing with custom sounds and new characters. Join a world of beats, vocals, and melodies combined to create your tracks.",
+    "howToPlayTitle": "How to Play Happy Wheels",
+    "howToPlayStep1": "Launch the Game: Access it online and get started.",
+    "howToPlayStep2": "Select Sounds: Explore a variety of beats, effects, and vocals.",
+    "howToPlayStep3": "Mix & Match: Drag sounds to characters and innovate your track.",
+    "keyFeaturesTitle": "Key Features of Happy Wheels",
+    "feature1Title": "New Musical Styles",
+    "feature1Description": "Experience fresh and diverse musical styles that enhance gameplay.",
+    "feature2Title": "Creative Freedom",
+    "feature2Description": "Enjoy expanded creative freedom with special sounds and characters.",
+    "feature3Title": "Optimized for Mobile",
+    "feature3Description": "Play Happy Wheels seamlessly on your mobile device.",
+    "feature4Title": "Free to Play",
+    "feature4Description": "Engage without limits - Happy Wheels is completely free!"
+  },
+  "HomeFAQs": {
+    "title": "FAQs about Happy Wheels"
+  },
+  "HomeRelatedVideo": {
+    "title": "Happy Wheels Video"
+  },
+  "HomeRecommendation": {
+    "title": "Recommended Games"
+  },
+  "HomeComments": {
+    "title": "Comments on Happy Wheels"
+  },
+  "GamePage": {
+    "title": "All Games",
+    "description": "All Games",
+    "games": "Games"
+  },
+  "CategoryPage": {
+    "categories": "Categories",
+    "noCategories": "No categories found",
+    "viewMore": "View More",
+    "page": "Page"
+  }
+}

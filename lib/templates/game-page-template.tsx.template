@@ -1,0 +1,186 @@
+import { alternatesLanguage, defaultLocale, locales } from '@/lib/i18n/locales';
+import { Metadata } from 'next';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { generateGameMetadata } from '@/lib/utils/game-metadata';
+import dynamic from 'next/dynamic';
+import FAQs from '@/app/[locale]/(public)/views/FAQs';
+import Features from '@/app/[locale]/(public)/views/Features';
+import IframeSection from '@/app/[locale]/(public)/views/IframeSection';
+import SectionWrapper from '@/app/[locale]/(public)/views/SectionWrapper';
+import {siteConfig as mainConfig} from '@/lib/config/site';
+import siteConfig from './config/config.json';
+import { SiteConfig} from '@/lib/types';
+import CustomizeFeatures from '@/app/[locale]/(public)/views/CustomizeFeatures';
+import IframeActions from '@/app/[locale]/(public)/views/IframeActions';
+import { AppLayout } from '@/lib/components/layout/AppLayout';
+import { getHomeSettings } from '@/lib/utils/game-box-settings';
+import IframeTopSlot from '@/lib/components/slot/iframe-top-slot';
+import IframeBottomSlot from '@/lib/components/slot/iframe-bottom-slot';
+import Breadcrumb from '@/lib/components/Breadcrumb';
+import matter from 'gray-matter';
+import { getCompleteLocales } from '@/lib/utils/content-completeness';
+import fs from 'fs';
+import path from 'path';
+import ScrollToTop from '@/lib/components/ScrollToTop';
+
+// 非关键组件使用动态导入优化加载速度
+const Comments = dynamic(() => import('@/app/[locale]/(public)/views/Comments'), { 
+  loading: () => <div className="h-32 animate-pulse bg-gray-200 rounded"></div>
+});
+const Recommendation = dynamic(() => import('@/app/[locale]/(public)/views/Recommendation'), {
+  loading: () => <div className="h-48 animate-pulse bg-gray-200 rounded"></div>
+});
+const RelatedVideo = dynamic(() => import('@/app/[locale]/(public)/views/RelatedVideo'), {
+  loading: () => <div className="h-32 animate-pulse bg-gray-200 rounded"></div>
+});
+const DownloadGame = dynamic(() => import('@/app/[locale]/(public)/views/DownloadGame'));
+const GameRecommendationCard = dynamic(() => import('@/app/[locale]/(public)/views/GameRecommendationCard'), {
+  loading: () => <div className="w-full h-96 animate-pulse bg-gray-200 rounded"></div>
+});
+
+type Props = {
+  params: Promise<{ locale: string }>;
+};
+
+export async function generateStaticParams() {
+  // 只生成有完整内容的语言版本
+  const completeLocales = await getCompleteLocales();
+  
+  console.log(`🎯 生成游戏页面: ${completeLocales.join(', ')}`);
+  
+  return completeLocales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale = defaultLocale } = await params;
+  setRequestLocale(locale);
+  
+  const siteConfig2 = siteConfig as unknown as SiteConfig;
+  
+  return generateGameMetadata({
+    locale,
+    siteConfig: siteConfig2,
+    gameConfig: {
+      name: siteConfig2.name,
+      categories: siteConfig2.categories,
+      createdTime: siteConfig2.createdTime || undefined,
+      updatedTime: siteConfig2.updatedTime || undefined,
+    }
+  });
+}
+
+export default async function Page({ params }: Props) {
+  const { locale = defaultLocale } = await params;
+  setRequestLocale(locale);
+  
+  const siteConfig2 = siteConfig as unknown as SiteConfig;
+  const pageName = siteConfig2.pageName;
+  let features2ContentResult = null;
+  
+  if(siteConfig2.customizeFeatures) {
+    try {
+      const featuresFile = path.join(process.cwd(), 'app', '[locale]', '(public)', 'games', pageName!, 'config', 'features', `${locale}.mdx`);
+      if (fs.existsSync(featuresFile)) {
+        const fileContent = fs.readFileSync(featuresFile, 'utf8');
+        const { content } = matter(fileContent);
+        features2ContentResult = content;
+      }
+    } catch (error) {
+      console.error('features2 section can not read ' + locale + '.mdx', error);
+    }
+  }
+
+  const PageContent = () => (
+    <div className="bg-background pt-5 pb-5">
+      <div className="container mx-auto">
+        <div className="flex flex-col lg:flex-row">
+          {/* 左侧主要内容区域 */}
+          <div className="flex-1 min-w-0">
+            {/* 面包屑导航 - 只在有分类时显示 */}
+            {siteConfig2.categories && siteConfig2.categories.length > 0 && pageName && (
+              <Breadcrumb
+                categoryName={siteConfig2.categories.find(cat => cat !== 'Featured Games') || siteConfig2.categories[0]}
+                gameTitle={siteConfig2.name || pageName}
+              />
+            )}
+            
+            <IframeTopSlot/>
+            <IframeSection pageName={pageName} />
+            {/* 游戏控制按钮区域 - 在游戏区域下方单独开辟区域 */}
+            <div className="flex justify-center mt-4 mb-4">
+              <IframeActions pageName={pageName} />
+            </div>
+            <IframeBottomSlot/>
+            <div className="">
+              <SectionWrapper className="max-full">
+                {siteConfig2.customizeFeatures && features2ContentResult ? 
+                  <CustomizeFeatures content={features2ContentResult} /> : 
+                  <Features pageName={pageName} />
+                }
+                <FAQs locale={locale} pageName={pageName} />
+                <RelatedVideo pageName={pageName} siteConfig={siteConfig2} />
+                <Comments pageName={pageName} siteConfig={siteConfig2} />
+              </SectionWrapper>
+            </div>
+            <Recommendation locale={locale} />
+            <DownloadGame pageName={pageName} siteConfig={siteConfig2} />
+          </div>
+          
+          {/* 右侧推荐卡片 - 移动端隐藏 */}
+          <GameRecommendationCard locale={locale} />
+        </div>
+      </div>
+    </div>
+  );
+
+  if (mainConfig.templateType === 'game-box') {
+    const settings = await getHomeSettings(locale);
+    return (
+      <AppLayout categories={settings.categories}>
+        <PageContent />
+        <ScrollToTop />
+      </AppLayout>
+    );
+  }
+
+  return (
+    <>
+      <PageContent />
+      <ScrollToTop />
+    </>
+  );
+}
+
+// ========================================
+// 模板使用说明（供开发者参考）
+// ========================================
+/*
+使用此模板创建新游戏页面的步骤：
+
+1. 复制此文件到对应的游戏目录下:
+   app/[locale]/(public)/games/[game-name]/page.tsx
+
+2. 在游戏目录下创建 config/config.json 文件:
+   {
+     "name": "Game Name",
+     "pagePath": "/games/game-name", 
+     "pageName": "game-name",
+     "gameType": "iframe",
+     "gameIframeUrl": "https://...",
+     "categories": ["Dash Games"],
+     "screenshotUrl": "/games/game-name/screenshot.webp"
+   }
+
+3. 创建相应的翻译文件在 messages/[locale]/games/ 目录下
+
+4. 测试构建和运行
+
+就这么简单！模板已经包含了所有必要的功能和优化，包括：
+- ✅ 懒加载优化（Comments、Recommendation等组件）
+- ✅ SEO优化（canonical标签、结构化数据）
+- ✅ 多语言支持
+- ✅ 响应式布局
+- ✅ 完整的游戏页面功能
+
+无需修改代码，只需要配置文件即可使用！
+*/

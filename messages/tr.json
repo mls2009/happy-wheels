@@ -1,0 +1,83 @@
+{
+  "title": "Happy Wheels | Ragdoll Physics Stunt Game",
+  "slogan": "Yeni Happy Wheels macerasını deneyin",
+  "description": "Happy Wheels'nin müzik dünyasına dalın ve yaratıcılığınızı serbest bırakın!",
+  "Loading": {
+    "title": "Happy Wheels yükleniyor..."
+  },
+  "Navbar": {
+    "title": "Navigasyon"
+  },
+  "Common": {
+    "createAt": "Oluşturulma Tarihi",
+    "guide": "Rehber",
+    "privacyPolicy": "Gizlilik Politikası",
+    "termsOfServices": "Hizmet Şartları",
+    "text": "İçerik",
+    "help": "Yardım",
+    "friendlyLinks": "Arkadaşlık Bağlantıları",
+    "articleList": "Article List",
+    "home": "Home",
+    "next": "Sonraki",
+    "previous": "Önceki",
+    "aboutUs": "About Us",
+    "contactUs": "Contact Us",
+    "dmca": "DMCA",
+    "search": "Search",
+    "showMore": "Show More",
+    "viewMore": "View More",
+    "languageSelection": "Select Language",
+    "showLess": "Show Less"
+  },
+  "HomeIframe": {
+    "title": "Happy Wheels'ı Keşfedin",
+    "description": "Happy Wheels'e doğrudan tarayıcınızda dalın. İndirme gerekmez - sonsuz müzik eğlencesi sizi bekliyor!",
+    "iframeTitle": "Happy Wheels Önizleme",
+    "fullscreenButton": "Tam Ekran",
+    "shareButton": "Paylaş",
+    "urlCopied": "URL panoya kopyalandı!",
+    "downloadGame": "Happy Wheels'ı İndir",
+    "playGame": "Oyun Oyna"
+  },
+  "HomeFeatures": {
+    "gameTitle": "Happy Wheels | Ragdoll Physics Stunt Game",
+    "whatIsTitle": "Happy Wheels nedir?",
+    "whatIsDescription": "Happy Wheels, özel seslerle ve yeni karakterlerle benzersiz müzik karıştırma sunan bir oyuncu tarafından değiştirilmiş oyun. Dönecekler, vokal ve melodilerle birleştirilmiş bir dünyaya katılın ve kendi parçalarınızı oluşturun.",
+    "howToPlayTitle": "Happy Wheels Nasıl Oynanır?",
+    "howToPlayStep1": "Oyunu Başlat: İnternet üzerinden erişin ve başlayın.",
+    "howToPlayStep2": "Sesleri Seç: Çeşitli dönecekler, efektler ve vokaller keşfedin.",
+    "howToPlayStep3": "Karıştır ve Eşleştir: Sesleri karakterlere sürükleyin ve parçanızı yenileyin.",
+    "keyFeaturesTitle": "Happy Wheels'nın Ana Özellikleri",
+    "feature1Title": "Yeni Müzik Stilleri",
+    "feature1Description": "Oyunculuğu geliştiren taze ve çeşitli müzik stillerini deneyin.",
+    "feature2Title": "Yaratıcı Özgürlük",
+    "feature2Description": "Özel sesler ve karakterlerle genişletilmiş yaratıcı özgürlüğü tadın.",
+    "feature3Title": "Mobil İçin Optimizasyonlu",
+    "feature3Description": "Happy Wheels'ı cep telefonunuzda sorunsuz oynayın.",
+    "feature4Title": "Ücretsiz Oynanabilir",
+    "feature4Description": "Sınırları yok - Happy Wheels tamamen ücretsizdir!"
+  },
+  "HomeFAQs": {
+    "title": "Happy Wheels Hakkında Sıkça Sorulan Sorular"
+  },
+  "HomeRelatedVideo": {
+    "title": "Happy Wheels Video"
+  },
+  "HomeRecommendation": {
+    "title": "Tavsiye Edilen Oyunlar"
+  },
+  "HomeComments": {
+    "title": "Happy Wheels Hakkında Yorumlar"
+  },
+  "GamePage": {
+    "title": "All Games",
+    "description": "All Games",
+    "games": "Games"
+  },
+  "CategoryPage": {
+    "categories": "Kategori",
+    "noCategories": "Kategori bulunamadı",
+    "viewMore": "Daha Fazla Görüntüle",
+    "page": "Sayfa"
+  }
+}

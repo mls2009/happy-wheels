@@ -1,0 +1,75 @@
+{
+  "title": "Happy Wheels ($Happy Wheels)",
+  "slogan": "Исследуйте новое приключение Happy Wheels",
+  "description": "Погрузитесь в музыкальный мир Happy Wheels и раскройте свою творческую силу!",
+  "Loading": {
+    "title": "Загрузка Happy Wheels..."
+  },
+  "Navbar": {
+    "title": "Навигация"
+  },
+  "Common": {
+    "createAt": "Создано",
+    "guide": "Руководство",
+    "privacyPolicy": "Политика конфиденциальности",
+    "termsOfServices": "Условия обслуживания",
+    "text": "Содержание",
+    "help": "Помощь",
+    "friendlyLinks": "Дружественные ссылки",
+    "articleList": "Article List",
+    "home": "Home",
+    "next": "Следующий",
+    "previous": "Предыдущий"
+  },
+  "HomeIframe": {
+    "title": "Откройте Happy Wheels",
+    "description": "Погрузитесь в Happy Wheels прямо в своем браузере. Нет необходимости в загрузке - бесконечная музыкальная радость ждет вас!",
+    "iframeTitle": "Предварительный просмотр Happy Wheels",
+    "fullscreenButton": "Полный экран",
+    "shareButton": "Поделиться",
+    "urlCopied": "URL скопирован в буфер обмена!",
+    "downloadGame": "Скачать Happy Wheels",
+    "playGame": "Играть в игру"
+  },
+  "HomeFeatures": {
+    "gameTitle": "Happy Wheels: Новое музыкальное путешествие ($Happy Wheels)",
+    "whatIsTitle": "Что такое Happy Wheels?",
+    "whatIsDescription": "Happy Wheels - это модифицированная игроками игра, предлагающая уникальное микширование музыки с пользовательскими звуками и новыми персонажами. Присоединяйтесь к миру ритмов, вокалов и мелодий, объединенных для создания своих треков.",
+    "howToPlayTitle": "Как играть в Happy Wheels",
+    "howToPlayStep1": "Запустить игру: Получите доступ к ней в Интернете и начните.",
+    "howToPlayStep2": "Выбрать звуки: Исследуйте различные ритмы, эффекты и вокалы.",
+    "howToPlayStep3": "Микшировать и совмещать: Перетащите звуки на персонажей и создайте свой трек.",
+    "keyFeaturesTitle": "Основные особенности Happy Wheels",
+    "feature1Title": "Новые музыкальные стили",
+    "feature1Description": "Исследуйте свежие и разнообразные музыкальные стили, которые улучшают игровой процесс.",
+    "feature2Title": "Творческая свобода",
+    "feature2Description": "Наслаждайтесь расширенной творческой свободой с использованием специальных звуков и персонажей.",
+    "feature3Title": "Оптимизирован для мобильных устройств",
+    "feature3Description": "Играйте в Happy Wheels без прерываний на своем мобильном устройстве.",
+    "feature4Title": "Бесплатно",
+    "feature4Description": "Возникните без ограничений - Happy Wheels совершенно бесплатен!"
+  },
+  "HomeFAQs": {
+    "title": "Вопросы и ответы о Happy Wheels"
+  },
+  "HomeRelatedVideo": {
+    "title": "Видео о Happy Wheels"
+  },
+  "HomeRecommendation": {
+    "title": "Рекомендуемые игры"
+  },
+  "HomeComments": {
+    "title": "Комментарии о Happy Wheels"
+  },
+  "GamePage": {
+    "title": "Все игры",
+    "description": "Все игры",
+    "games": "Игры"
+  },
+  "CategoryPage": {
+    "categories": "Категории",
+    "noCategories": "Категории не найдены",
+    "viewMore": "Посмотреть больше",
+    "page": "Страница"
+  }
+}

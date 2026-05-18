@@ -1,0 +1,75 @@
+{
+  "title": "Happy Wheels ($Happy Wheels)",
+  "slogan": "Découvrez la nouvelle aventure de Happy Wheels",
+  "description": "Plongez dans le monde musical de Happy Wheels et libérez votre créativité!",
+  "Loading": {
+    "title": "Chargement de Happy Wheels..."
+  },
+  "Navbar": {
+    "title": "Navigation"
+  },
+  "Common": {
+    "createAt": "Créé le",
+    "guide": "Guide",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfServices": "Conditions d'utilisation",
+    "text": "Contenu",
+    "help": "Aide",
+    "friendlyLinks": "Liens amicaux",
+    "articleList": "Article List",
+    "home": "Home",
+    "next": "Suivant",
+    "previous": "Précédent"
+  },
+  "HomeIframe": {
+    "title": "Découvrir Happy Wheels",
+    "description": "Plongez directement dans Happy Wheels dans votre navigateur. Pas de téléchargement nécessaire - une musique infinie vous attend!",
+    "iframeTitle": "Aperçu de Happy Wheels",
+    "fullscreenButton": "Plein écran",
+    "shareButton": "Partager",
+    "urlCopied": "L'URL a été copiée dans le presse-papiers!",
+    "downloadGame": "Télécharger Happy Wheels",
+    "playGame": "Jouer au jeu"
+  },
+  "HomeFeatures": {
+    "gameTitle": "Happy Wheels : Un nouveau voyage musical ($Happy Wheels)",
+    "whatIsTitle": "Qu'est-ce que Happy Wheels?",
+    "whatIsDescription": "Happy Wheels est un jeu modifié par les fans offrant un mélange musical unique avec des sons personnalisés et de nouveaux personnages. Rejoignez un monde de rythmes, de voix et de mélodies combinés pour créer vos titres.",
+    "howToPlayTitle": "Comment jouer à Happy Wheels",
+    "howToPlayStep1": "Lancer le jeu : Accédez en ligne et commencez.",
+    "howToPlayStep2": "Sélectionner les sons : Explorez une variété de rythmes, d'effets et de voix.",
+    "howToPlayStep3": "Mélanger et associer : Faites glisser les sons sur les personnages et innovez dans votre titre.",
+    "keyFeaturesTitle": "Caractéristiques clés de Happy Wheels",
+    "feature1Title": "Nouveaux styles musicaux",
+    "feature1Description": "Découvrez de nouveaux et divers styles musicaux qui améliorent le jeu.",
+    "feature2Title": "Liberté créative",
+    "feature2Description": "Profitez d'une liberté créative élargie avec des sons spéciaux et des personnages.",
+    "feature3Title": "Optimisé pour mobile",
+    "feature3Description": "Jouez à Happy Wheels sans problèmes sur votre appareil mobile.",
+    "feature4Title": "Gratuit à jouer",
+    "feature4Description": "Jouez sans limite - Happy Wheels est totalement gratuit!"
+  },
+  "HomeFAQs": {
+    "title": "Questions fréquentes sur Happy Wheels"
+  },
+  "HomeRelatedVideo": {
+    "title": "Vidéo de Happy Wheels"
+  },
+  "HomeRecommendation": {
+    "title": "Jeux recommandés"
+  },
+  "HomeComments": {
+    "title": "Commentaires sur Happy Wheels"
+  },
+  "GamePage": {
+    "title": "Tous les jeux",
+    "description": "Tous les jeux",
+    "games": "Jeux"
+  },
+  "CategoryPage": {
+    "categories": "Catégories",
+    "noCategories": "Aucune catégorie trouvée",
+    "viewMore": "Voir plus",
+    "page": "Page"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Super Jump Adventure",
+  "custom_slug": "",
+  "iframe_url": "https://example.com/game/super-jump-adventure/",
+  "screenshot_url": "https://example.com/images/super-jump-adventure-screenshot.webp",
+  "categories": ["Featured Games", "Action Games"],
+  "is_recommended": true,
+  "custom_features": "Super Jump Adventure is an exciting platformer game where players control a brave hero jumping through challenging levels. The game features dynamic obstacles, power-ups, and multiple worlds to explore. Players must master precise timing and quick reflexes to overcome increasingly difficult challenges. With vibrant graphics and engaging soundtrack, this game offers hours of entertainment for players of all skill levels.",
+  "faqs_content": "The game focuses on jumping mechanics and platforming challenges. Players can collect coins and power-ups to enhance their abilities. Multiple difficulty levels are available, from beginner-friendly stages to expert challenges. The game supports both keyboard and touch controls for different devices."
+}

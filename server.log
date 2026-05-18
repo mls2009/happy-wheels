@@ -1,0 +1,19 @@
+yarn run v1.22.22
+$ next dev
+   ▲ Next.js 15.3.1
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.31.8:3000
+   - Environments: .env
+   - Experiments (use with caution):
+     · cssChunking
+
+ ✓ Starting...
+ ✓ Ready in 1248ms
+ ✓ Compiled /middleware in 413ms (183 modules)
+ ○ Compiling /[locale]/c/[[...]] ...
+###加载theme dark
+ ✓ Compiled /[locale]/c/[[...]] in 6.3s (5616 modules)
+ GET /c/featured 200 in 7664ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 592ms (3105 modules)
+ GET /favicon.ico 200 in 655ms

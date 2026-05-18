@@ -1,0 +1,65 @@
+{
+  "en": [
+    "/games/happy-wheels.json",
+    "/games/bike-xtreme.json",
+    "/games/moto-x3m.json",
+    "/games/slope.json",
+    "/games/subway-surfers.json",
+    "/games/cowboy-safari.json",
+    "/games/wacky-flip.json",
+    "/games/tap-road.json",
+    "/games/ragdoll-playground.json",
+    "/games/street-wheelie.json"
+  ],
+  "zh-CN": [
+    "/games/happy-wheels.json"
+  ],
+  "es": [
+    "/games/happy-wheels.json"
+  ],
+  "fr": [
+    "/games/happy-wheels.json"
+  ],
+  "bn": [
+    "/games/happy-wheels.json"
+  ],
+  "ru": [
+    "/games/happy-wheels.json"
+  ],
+  "pt": [
+    "/games/happy-wheels.json"
+  ],
+  "pt-BR": [
+    "/games/happy-wheels.json"
+  ],
+  "id": [
+    "/games/happy-wheels.json"
+  ],
+  "de": [
+    "/games/happy-wheels.json"
+  ],
+  "ja": [
+    "/games/happy-wheels.json"
+  ],
+  "tr": [
+    "/games/happy-wheels.json"
+  ],
+  "vi": [
+    "/games/happy-wheels.json"
+  ],
+  "th": [
+    "/games/happy-wheels.json"
+  ],
+  "ko": [
+    "/games/happy-wheels.json"
+  ],
+  "it": [
+    "/games/happy-wheels.json"
+  ],
+  "uk": [
+    "/games/happy-wheels.json"
+  ],
+  "zh-TW": [
+    "/games/happy-wheels.json"
+  ]
+}

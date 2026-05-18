@@ -1,0 +1,84 @@
+{
+  "happy-wheels": {
+    "title": "Happy Wheels | 死亡独轮车在线玩",
+    "slogan": "物理碰撞、混乱与特技生存",
+    "description": "在线游玩 Happy Wheels (死亡独轮车)。体验基于物理引擎的混乱特技游戏，操控古怪的角色挑战危险的障碍赛道。",
+    "Loading": {
+      "title": "正在加载 Happy Wheels..."
+    },
+    "loadingTitle": "正在加载 Happy Wheels...",
+    "Navbar": {
+      "title": "导航"
+    },
+    "Common": {
+      "createAt": "发布于",
+      "guide": "指南",
+      "privacyPolicy": "隐私政策",
+      "termsOfServices": "服务条款",
+      "text": "内容",
+      "help": "帮助",
+      "friendlyLinks": "友情链接",
+      "articleList": "文章列表",
+      "home": "首页",
+      "next": "下一页",
+      "previous": "上一页"
+    },
+    "HomeIframe": {
+      "title": "在线游玩 Happy Wheels",
+      "description": "尽情享受这款刺激的 Happy Wheels 游戏",
+      "iframeTitle": "游戏预览",
+      "fullscreenButton": "全屏",
+      "shareButton": "分享",
+      "urlCopied": "链接已复制！",
+      "downloadGame": "下载游戏",
+      "playGame": "开始游戏"
+    },
+    "HomeFeatures": {
+      "gameTitle": "Happy Wheels | 物理特技生存游戏",
+      "whatIsTitle": "什么是 Happy Wheels?",
+      "whatIsDescription": "体验终极的 Happy Wheels 冒险之旅",
+      "howToPlayTitle": "如何游玩 Happy Wheels",
+      "howToPlayStep1": "启动游戏：在线访问并立即开始挑战。",
+      "howToPlayStep2": "掌握操作：学习直观的操控系统。",
+      "howToPlayStep3": "赢得胜利：完成挑战并达到新的高度。",
+      "keyFeaturesTitle": "Happy Wheels 核心特色",
+      "feature1Title": "引人入胜的玩法",
+      "feature1Description": "体验身临其境且极具挑战性的游戏机制。",
+      "feature2Title": "精美的图形",
+      "feature2Description": "享受高质量的视觉效果和流畅的动画。",
+      "feature3Title": "循序渐进的难度",
+      "feature3Description": "挑战日益困难的关卡和障碍。",
+      "feature4Title": "即时游玩",
+      "feature4Description": "无需任何限制，直接在浏览器中开始你的挑战。"
+    },
+    "HomeFAQs": {
+      "title": "关于 Happy Wheels 的常见问题"
+    },
+    "HomeRelatedVideo": {
+      "title": "游戏视频"
+    },
+    "HomeRecommendation": {
+      "title": "推荐游戏"
+    },
+    "HomeComments": {
+      "title": "玩家对 Happy Wheels 的评价"
+    },
+    "GamePage": {
+      "title": "所有游戏",
+      "description": "所有游戏",
+      "games": "游戏"
+    },
+    "CategoryPage": {
+      "categories": "分类",
+      "noCategories": "未找到分类",
+      "viewMore": "查看更多",
+      "page": "页"
+    },
+    "faqs": [
+      {
+        "question": "我该如何控制角色？",
+        "answer": "使用方向键进行移动和平衡控制。"
+      }
+    ]
+  }
+}

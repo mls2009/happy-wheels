@@ -1,0 +1,83 @@
+{
+  "title": "Happy Wheels | 物理特技障碍闯关游戏",
+  "slogan": "物理碰撞、混乱与特技生存",
+  "description": "在线游玩 Happy Wheels (死亡独轮车)。体验基于物理引擎的混乱特技游戏，操控古怪的角色挑战危险的障碍赛道。",
+  "Loading": {
+    "title": "正在加载 Happy Wheels..."
+  },
+  "Navbar": {
+    "title": "导航"
+  },
+  "Common": {
+    "createAt": "发布于",
+    "guide": "指南",
+    "privacyPolicy": "隐私政策",
+    "termsOfServices": "服务条款",
+    "text": "内容",
+    "help": "帮助",
+    "friendlyLinks": "友情链接",
+    "articleList": "文章列表",
+    "home": "首页",
+    "next": "下一页",
+    "previous": "上一页",
+    "aboutUs": "关于我们",
+    "contactUs": "联系我们",
+    "dmca": "DMCA",
+    "search": "搜索",
+    "showMore": "显示更多",
+    "showLess": "收起",
+    "viewMore": "查看更多",
+    "languageSelection": "选择语言"
+  },
+  "HomeIframe": {
+    "title": "探索 Happy Wheels",
+    "description": "直接在浏览器中进入 Happy Wheels 的混乱世界。无需下载，即开即玩！",
+    "iframeTitle": "Happy Wheels 游戏界面",
+    "fullscreenButton": "全屏",
+    "shareButton": "分享",
+    "urlCopied": "链接已复制！",
+    "downloadGame": "下载 Happy Wheels",
+    "playGame": "立即开始"
+  },
+  "HomeFeatures": {
+    "gameTitle": "Happy Wheels | 物理特技障碍闯关游戏",
+    "whatIsTitle": "什么是 Happy Wheels?",
+    "whatIsDescription": "Happy Wheels 是一款基于物理引擎的障碍赛游戏，玩家可以操控各种骑着不同交通工具的角色。在危险的陷阱中穿梭，通过复杂的关卡，并享受搞笑的布娃娃物理效果。",
+    "howToPlayTitle": "如何游玩 Happy Wheels",
+    "howToPlayStep1": "选择角色：从一众独特的角色中进行选择，每个角色都有自己的交通工具。",
+    "howToPlayStep2": "掌控赛道：使用方向键移动和平衡，使用特殊按键触发角色独特技能。",
+    "howToPlayStep3": "到达终点：克服地刺、粉碎机和深渊，安全（或至少留口气）到达终点。",
+    "keyFeaturesTitle": "Happy Wheels 核心特色",
+    "feature1Title": "布娃娃物理系统",
+    "feature1Description": "体验不可预测且通常非常搞笑的物理驱动交互和碰撞效果。",
+    "feature2Title": "多样化的角色",
+    "feature2Description": "扮演从轮椅大叔到赛格威先锋等各具特色的角色。",
+    "feature3Title": "极具挑战的关卡",
+    "feature3Description": "挑战数百个充满创意且致命的障碍赛道。",
+    "feature4Title": "即时游玩",
+    "feature4Description": "无需安装，直接在浏览器中即可开始你的挑战之旅。"
+  },
+  "HomeFAQs": {
+    "title": "关于 Happy Wheels 的常见问题"
+  },
+  "HomeRelatedVideo": {
+    "title": "Happy Wheels 游戏视频"
+  },
+  "HomeRecommendation": {
+    "title": "推荐游戏"
+  },
+  "HomeComments": {
+    "title": "玩家对 Happy Wheels 的评价"
+  },
+  "GamePage": {
+    "title": "所有游戏",
+    "description": "所有游戏",
+    "games": "游戏"
+  },
+  "CategoryPage": {
+    "categories": "分类",
+    "noCategories": "未找到分类",
+    "viewMore": "查看更多",
+    "page": "页"
+  }
+}

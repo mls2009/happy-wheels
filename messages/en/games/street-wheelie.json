@@ -1,0 +1,104 @@
+{
+  "street-wheelie": {
+    "title": "Street Wheelie | Stunt Simulator",
+    "slogan": "Master the wheelie, rule the road!",
+    "description": "Street Wheelie is a free 3D motorbike stunt game with realistic physics. Ride open city and country maps, hold the longest wheelies, unlock bikes, and master balance and throttle control.",
+    "Loading": {
+      "title": "Loading Street Wheelie..."
+    },
+    "loadingTitle": "Loading Street Wheelie...",
+    "Navbar": {
+      "title": "Nav"
+    },
+    "Common": {
+      "createAt": "Create At",
+      "guide": "Guide",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfServices": "Terms of Services",
+      "text": "Content",
+      "help": "Help",
+      "friendlyLinks": "Friendly Links",
+      "articleList": "Article List",
+      "home": "Home",
+      "next": "Next",
+      "previous": "Previous"
+    },
+    "HomeIframe": {
+      "title": "Play Street Wheelie",
+      "description": "Master the wheelie, rule the road!",
+      "iframeTitle": "Game Preview",
+      "fullscreenButton": "Fullscreen",
+      "shareButton": "Share",
+      "urlCopied": "URL copied to clipboard!",
+      "downloadGame": "Download Game",
+      "playGame": "Play Game"
+    },
+    "HomeFeatures": {
+      "gameTitle": "Street Wheelie | Stunt Simulator",
+      "whatIsTitle": "What is Street Wheelie?",
+      "whatIsDescription": "Street Wheelie is a physics-based stunt game where you balance on one wheel through open maps, focusing on throttle control and rider lean to achieve the longest, cleanest wheelies.",
+      "howToPlayTitle": "How to Play Street Wheelie",
+      "howToPlayStep1": "Launch the Game: Access it online and get started instantly.",
+      "howToPlayStep2": "Master the Controls: Learn the intuitive control system.",
+      "howToPlayStep3": "Achieve Victory: Complete challenges and reach new heights.",
+      "keyFeaturesTitle": "Key Features of Street Wheelie",
+      "feature1Title": "Engaging Gameplay",
+      "feature1Description": "Experience immersive and challenging gameplay mechanics.",
+      "feature2Title": "Stunning Graphics",
+      "feature2Description": "Enjoy high-quality visuals and smooth animations.",
+      "feature3Title": "Progressive Difficulty",
+      "feature3Description": "Master increasingly challenging levels and obstacles.",
+      "feature4Title": "Free to Play",
+      "feature4Description": "Enjoy unlimited gaming challenges and entertainment without restrictions."
+    },
+    "HomeFAQs": {
+      "title": "FAQs about Street Wheelie"
+    },
+    "HomeRelatedVideo": {
+      "title": "Game Video"
+    },
+    "HomeRecommendation": {
+      "title": "Recommends"
+    },
+    "HomeComments": {
+      "title": "Comments on Street Wheelie"
+    },
+    "GamePage": {
+      "title": "All Games",
+      "description": "All Games",
+      "games": "Games"
+    },
+    "CategoryPage": {
+      "categories": "Categories",
+      "noCategories": "No categories found",
+      "viewMore": "View More",
+      "page": "Page"
+    },
+    "faqs": [
+      {
+        "question": "Can I play Street Wheelie with friends in multiplayer mode?",
+        "answer": "Street Wheelie is a single‑player 3D stunt and balance game with no built‑in online or split‑screen multiplayer modes. While you cannot race or cooperate in real‑time with friends, you can informally compare scores or distances after each session."
+      },
+      {
+        "question": "What are the best strategies for winning in Street Wheelie?",
+        "answer": "Since there is no finish line, 'winning' means riding farther and holding longer wheelies without crashing. Best strategies include maintaining a moderate speed and mid‑range wheelie angle, using small tap adjustments on lean rather than big holds, learning which parts of each map are smooth for long wheelies, and practicing on easier maps first before tackling complex urban layouts."
+      },
+      {
+        "question": "What are the main mission types in Street Wheelie?",
+        "answer": "Street Wheelie does not feature structured missions. Instead, it offers open‑ended stunt riding across maps such as Practice, City, Country, and Town. Core objectives include riding the farthest distance with the front wheel lifted and maintaining clean, long wheelies to earn higher scores and unlock bikes and gear."
+      },
+      {
+        "question": "Is Street Wheelie free to play?",
+        "answer": "Yes. Street Wheelie is a free online HTML5 game available on sites like A‑Z Games, Dinosaur‑Game, and Soflo Wheelie Life. It requires no up‑front purchase and can be played on desktop, tablet, or mobile browsers."
+      },
+      {
+        "question": "Do I need to download or install anything to play Street Wheelie?",
+        "answer": "No download or installation is required. The main version of Street Wheelie runs directly in modern browsers using HTML5. Simply visit a hosting site such as Azgames or Soflo Wheelie Life, select the game, and start playing immediately."
+      },
+      {
+        "question": "Is Street Wheelie suitable for beginners?",
+        "answer": "Yes, Street Wheelie is beginner‑friendly for physics and driving games. It features simple controls, open maps, and a focus on practice rather than competition. This makes it a good way to build coordination, timing, and spatial awareness before moving on to more complex multiplayer titles."
+      }
+    ]
+  }
+}

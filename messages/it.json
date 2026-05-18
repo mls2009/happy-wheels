@@ -1,0 +1,83 @@
+{
+  "title": "Happy Wheels | Ragdoll Physics Stunt Game",
+  "slogan": "Esperienza la nuova avventura di Happy Wheels",
+  "description": "Tuffati nel mondo musicale di Happy Wheels e libera la tua creatività!",
+  "Loading": {
+    "title": "Caricamento di Happy Wheels..."
+  },
+  "Navbar": {
+    "title": "Navigazione"
+  },
+  "Common": {
+    "createAt": "Creato il",
+    "guide": "Guida",
+    "privacyPolicy": "Politica sulla privacy",
+    "termsOfServices": "Termini di servizio",
+    "text": "Contenuto",
+    "help": "Aiuto",
+    "friendlyLinks": "Collegamenti utili",
+    "articleList": "Article List",
+    "home": "Home",
+    "next": "Successivo",
+    "previous": "Precedente",
+    "aboutUs": "About Us",
+    "contactUs": "Contact Us",
+    "dmca": "DMCA",
+    "search": "Search",
+    "showMore": "Show More",
+    "viewMore": "View More",
+    "languageSelection": "Select Language",
+    "showLess": "Show Less"
+  },
+  "HomeIframe": {
+    "title": "Scopri Happy Wheels",
+    "description": "Indaga in Happy Wheels direttamente nel tuo browser. Nessun download necessario - l'infinito divertimento musicale ti aspetta!",
+    "iframeTitle": "Anteprima di Happy Wheels",
+    "fullscreenButton": "Schermo intero",
+    "shareButton": "Condividi",
+    "urlCopied": "URL copiato negli appunti!",
+    "downloadGame": "Scarica Happy Wheels",
+    "playGame": "Gioca"
+  },
+  "HomeFeatures": {
+    "gameTitle": "Happy Wheels | Ragdoll Physics Stunt Game",
+    "whatIsTitle": "Che cos'è Happy Wheels?",
+    "whatIsDescription": "Happy Wheels è un gioco modificato dai fan che offre un'unica miscela musicale con suoni personalizzati e nuovi personaggi. Unisciti a un mondo di ritmi, voci e melodie combinate per creare le tue tracce.",
+    "howToPlayTitle": "Come giocare a Happy Wheels",
+    "howToPlayStep1": "Avvia il gioco: Accedilo online e inizia.",
+    "howToPlayStep2": "Seleziona i suoni: Esplora una varietà di ritmi, effetti e voci.",
+    "howToPlayStep3": "Mescola e abbinamento: Trascina i suoni sui personaggi e innova la tua traccia.",
+    "keyFeaturesTitle": "Caratteristiche principali di Happy Wheels",
+    "feature1Title": "Nuovi stili musicali",
+    "feature1Description": "Esperienza stili musicali freschi e diversi che migliorano il gameplay.",
+    "feature2Title": "Libertà creativa",
+    "feature2Description": "Goditi una maggiore libertà creativa con suoni speciali e personaggi.",
+    "feature3Title": "Ottimizzato per mobile",
+    "feature3Description": "Gioca a Happy Wheels senza interruzioni sul tuo dispositivo mobile.",
+    "feature4Title": "Gratuito da giocare",
+    "feature4Description": "Immergiti senza limiti - Happy Wheels è completamente gratuito!"
+  },
+  "HomeFAQs": {
+    "title": "Domande frequenti su Happy Wheels"
+  },
+  "HomeRelatedVideo": {
+    "title": "Video di Happy Wheels"
+  },
+  "HomeRecommendation": {
+    "title": "Giochi consigliati"
+  },
+  "HomeComments": {
+    "title": "Commenti su Happy Wheels"
+  },
+  "GamePage": {
+    "title": "Tutti i giochi",
+    "description": "Tutti i giochi",
+    "games": "Giochi"
+  },
+  "CategoryPage": {
+    "categories": "Categorie",
+    "noCategories": "Nessuna categoria trovata",
+    "viewMore": "Visualizza di più",
+    "page": "Pagina"
+  }
+}
