@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
 import { useLocale } from 'next-intl';
 import { useRouter } from 'next/navigation';
 
@@ -12,26 +12,8 @@ export default function GameSearch({
   mobile?: boolean;
 }) {
   const [q, setQ] = useState('');
-  const [items, setItems] = useState<Array<{ title: string; url: string; cover?: string }>>([]);
-  const [loading, setLoading] = useState(false);
   const locale = useLocale();
   const router = useRouter();
-  const timer = useRef<number | null>(null);
-
-  const fetchSearch = (keyword: string) => {
-    if (!keyword.trim()) { setItems([]); return; }
-    setLoading(true);
-    fetch(`/api/search?q=${encodeURIComponent(keyword)}&locale=${encodeURIComponent(locale as string)}`)
-      .then((r) => r.json())
-      .then((data) => setItems(data.items || []))
-      .finally(() => setLoading(false));
-  };
-
-  useEffect(() => {
-    if (timer.current) window.clearTimeout(timer.current);
-    timer.current = window.setTimeout(() => fetchSearch(q), 200) as any;
-    return () => { if (timer.current) window.clearTimeout(timer.current); };
-  }, [q]);
 
   const onSubmit = (e: React.FormEvent) => {
     e.preventDefault();

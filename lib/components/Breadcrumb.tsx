@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useLocale } from 'next-intl';
 import { ChevronRight, Home } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { getClientCategories } from '@/lib/utils/client-game-box-settings';
 
 interface BreadcrumbProps {
   categoryName: string;
@@ -37,23 +37,7 @@ function getCategoryPath(categoryName: string, categories: CategoryConfig[]): st
 
 export default function Breadcrumb({ categoryName, gameTitle }: BreadcrumbProps) {
   const locale = useLocale();
-  const [categories, setCategories] = useState<CategoryConfig[]>([]);
-
-  useEffect(() => {
-    const fetchCategories = async () => {
-      try {
-        const response = await fetch(`/api/categories?locale=${locale}`);
-        const data = await response.json();
-        setCategories(data.categories || []);
-      } catch (error) {
-        console.error('Failed to fetch categories for breadcrumb:', error);
-        setCategories([]);
-      }
-    };
-
-    fetchCategories();
-  }, [locale]);
-
+  const categories = getClientCategories(locale as string);
   const categoryPath = getCategoryPath(categoryName, categories);
 
   return (
