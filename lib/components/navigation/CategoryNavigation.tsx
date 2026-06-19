@@ -1,44 +1,21 @@
 'use client';
 
-import { useState, useEffect } from 'react';
-import { GameCategory } from '@/lib/types';
 import { Link } from '@/lib/i18n/navigation';
 import { usePathname } from 'next/navigation';
 import { useLocale } from 'next-intl';
 import { cn } from '@/lib/utils';
 import InlineSvg from '@/lib/components/inline-svg';
 import { IconCategory } from '@tabler/icons-react';
+import { getClientCategories } from '@/lib/utils/client-game-box-settings';
 
 interface CategoryNavigationProps {
   className?: string;
 }
 
 export function CategoryNavigation({ className }: CategoryNavigationProps) {
-  const [categories, setCategories] = useState<GameCategory[]>([]);
-  const [loading, setLoading] = useState(true);
   const pathname = usePathname();
   const locale = useLocale();
-
-  useEffect(() => {
-    const fetchCategories = async () => {
-      try {
-        const response = await fetch(`/api/categories?locale=${locale}`);
-        const data = await response.json();
-        setCategories(data.categories || []);
-      } catch (error) {
-        console.error('Failed to fetch categories:', error);
-        setCategories([]);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    fetchCategories();
-  }, [locale]);
-
-  if (loading) {
-    return null; // 或者显示skeleton
-  }
+  const categories = getClientCategories(locale as string);
 
   if (categories.length === 0) {
     return null;

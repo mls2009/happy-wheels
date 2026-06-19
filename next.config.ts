@@ -88,6 +88,26 @@ const nextConfig: NextConfig = {
     env: {
         UE_WEB_URL: process.env.UE_WEB_URL,
     },
+    async rewrites() {
+        return [
+            { source: '/', destination: '/en' },
+            { source: '/games', destination: '/en/games' },
+            { source: '/games/:path*', destination: '/en/games/:path*' },
+            { source: '/c', destination: '/en/c' },
+            { source: '/c/:path*', destination: '/en/c/:path*' },
+            { source: '/search', destination: '/en/search' },
+            { source: '/blogs', destination: '/en/blogs' },
+            { source: '/blogs/:path*', destination: '/en/blogs/:path*' },
+            { source: '/t', destination: '/en/t' },
+            { source: '/t/:path*', destination: '/en/t/:path*' },
+            { source: '/about-us', destination: '/en/about-us' },
+            { source: '/contact-us', destination: '/en/contact-us' },
+            { source: '/dmca', destination: '/en/dmca' },
+            { source: '/privacy-policy', destination: '/en/privacy-policy' },
+            { source: '/terms-of-services', destination: '/en/terms-of-services' },
+        ];
+    },
+
     // 动态生成重定向规则
     async redirects() {
         return generateGameRedirects();
